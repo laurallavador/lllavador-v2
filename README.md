@@ -1,21 +1,21 @@
-# Portfolio de Laura Llavador
+# Portfolio de Laura Llavador, edición en color
 
-Versión con el estilo visual actualizado y Joyería Suárez como primer ejemplo del caso de Kimera.
+Web estática, sin instalación ni compilación. Abre index.html, o sirve la carpeta con `python -m http.server 8000`.
 
-## Qué contiene
+- **css/site.css**: todo el diseño. Los colores, radios y tamaños están arriba, en `:root`. El color de cada proyecto es `--field` (busca `.case-nextport`, `.case-compressflow`, `.case-comida`).
+- **js/pit.js**: los personajes que caen en la portada. Usa Matter.js (js/matter.min.js, licencia MIT).
+- **js/site.js**: ojos que siguen el cursor, menú móvil, pestañas de Product preview y visor de capturas.
+- **js/theme.js**: modo claro y oscuro.
+- **asset/**: tus imágenes, vídeo y CV originales, más la tipografía Host Grotesk (licencia OFL).
 
-La web completa en HTML, CSS y JavaScript, con imágenes, tipografías locales, CV y el vídeo 3D de NextPort. Es una web estática: no necesita instalar dependencias ni compilarse.
+## Idiomas
 
-## Subir a GitHub
+Las páginas en inglés están en la raíz y las de español en la carpeta **es/**, con los mismos nombres. Comparten estilos, scripts e imágenes. Si cambias un texto, cámbialo en las dos. El selector EN / ES es un enlace a la misma página en el otro idioma. Los enlaces `hreflang` del `<head>` usan https://www.laurallavador.com/: cámbialos si publicas en otro dominio.
 
-1. Descomprime este ZIP en tu ordenador.
-2. Sube los archivos y carpetas descomprimidos a tu repositorio. El archivo index.html debe quedar en la raíz del proyecto.
-3. Conserva la carpeta asset y el resto de archivos con sus nombres y estructura.
+Con la preferencia de reducir movimiento activada en el sistema, no hay animaciones y los personajes aparecen ya colocados.
 
 ## Publicar en tu VPS
 
-Obtén o actualiza este repositorio en el VPS. Configura el servidor web de tu dominio para servir la carpeta que contiene index.html como directorio público. Los archivos pueden servirse directamente, sin ejecutar un proceso de Node.js.
+Actualiza el repositorio en el VPS y sirve como directorio público la carpeta que contiene index.html. No hace falta ejecutar ningún proceso de Node.js. La versión en español queda en /es/. Si quieres rutas sin extensión, como /kimera, configura esa equivalencia en tu servidor web, también para /es/.
 
-La portada es index.html. Los proyectos son kimera.html, nextport.html, compressflow.html y comida.html. Los enlaces internos ya utilizan estas rutas .html. Si quieres acceder también mediante rutas sin extensión, como /kimera, configura esa equivalencia en tu servidor web.
-
-Las fuentes incluyen sus licencias en asset/fonts.
+Esta versión sustituye los CSS, JS y tipografías de la anterior, que siguen en la rama main.
