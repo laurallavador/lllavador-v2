@@ -31,7 +31,7 @@
     };
     let place = null;
     const measure = () => {
-      const s = scene.getBoundingClientRect(), d = dock.getBoundingClientRect(), H = h1.getBoundingClientRect();
+      const s = mover.offsetParent.getBoundingClientRect(), d = dock.getBoundingClientRect(), H = h1.getBoundingClientRect();
       const spot = w => { const b = w.getBoundingClientRect(), f = parseFloat(getComputedStyle(h1).fontSize); return { x: b.left - H.left, w: b.width, y: w.closest('.line').offsetTop + w.closest('.line').offsetHeight - f * .15 }; };
       place = { x: d.left - s.left - mover.offsetLeft, y: d.top - s.top - mover.offsetTop, k: d.width / mover.offsetWidth, a: spot(words.cart), b: spot(words.ship) };
     };
@@ -41,7 +41,7 @@
       const m = ease(t), sweep = ease(clamp((t - .28) / .72)), ink = ease(clamp(t / .62)), { x, y, k, a, b } = place;
       scene.style.setProperty('--p', m.toFixed(4)); scene.style.setProperty('--w', sweep.toFixed(4)); scene.style.setProperty('--so', sweep > 0 && sweep < 1 ? 1 : 0);
       line.style.transform = `translate(${mix(a.x, b.x, ink)}px,${mix(a.y, b.y, ink)}px)`; line.style.width = mix(a.w, b.w, ink) + 'px';
-      mover.style.transform = `translate(${x * m}px,${y * m - Math.sin(Math.PI * m) * 34}px) scale(${mix(1, k, m)}) rotate(${Math.sin(Math.PI * m) * -5}deg)`;
+      mover.style.transform = `translate(${x * m}px,${y * m - Math.sin(Math.PI * m) * 12}px) scale(${mix(1, k, m)}) rotate(${Math.sin(Math.PI * m) * -5}deg)`;
       att(part('hull')[0], { d: poly(...hull, m) }); att(part('rim')[0], { d: poly(...rim, m) });
       att(part('handle')[0], { d: poly(...handle, m, ''), 'stroke-width': mix(10, 17, m) }); att(part('leg')[0], { d: poly(...leg, m, ''), opacity: 1 - m });
       att(part('bridge')[0], { transform: `translate(0 116) scale(1 ${clamp((m - .35) / .65)})` }); att(part('grid')[0], { opacity: clamp(1 - m * 2) });
@@ -84,21 +84,18 @@
 
   /* ---- Laura's notes ---- */
   const toggles = $$('.notes-toggle');
+  // Every note is drawn the same way: from the detail to the nearest edge of the capture,
+  // along the margin of the stage and down to the note, so the line never runs over the interface.
   const sketch = () => $$('.annot').forEach(fig => {
     $('.leader', fig)?.remove(); const n = $('.note', fig); if (!n || n.hidden) return;
-    const f = fig.getBoundingClientRect(), pic = $$('img', fig).find(i => i.offsetWidth && !i.closest('.off')); if (!pic) return;
-    const i = pic.getBoundingClientRect(), b = n.getBoundingClientRect(), narrow = matchMedia('(max-width:900px)').matches;
-    const small = narrow && n.dataset.mx && matchMedia('(max-width:700px)').matches;
-    let box = i; const mob = $('.flow-mob', fig); if (small && mob) box = mob.getBoundingClientRect();
-    const x = box.left - f.left + box.width * (small ? n.dataset.mx : n.dataset.x) / 100, y = box.top - f.top + box.height * (small ? n.dataset.my : n.dataset.y) / 100;
-    let d;
-    if (narrow) { const nx = b.left - f.left + 14 + 14, ny = b.top - f.top + 34; const side = 14; d = x < side + 12 ? `M${x} ${y + 9}V${ny}H${nx}` : `M${x} ${y + 9}V${box.bottom - f.top + 8}Q${x} ${box.bottom - f.top + 14} ${x - 6} ${box.bottom - f.top + 14}H${side + 6}Q${side} ${box.bottom - f.top + 14} ${side} ${box.bottom - f.top + 20}V${ny}H${nx}`; }
-    else if (n.dataset.route) { // round the outside, so the line never runs over the interface
-      const ex = b.left - f.left - 10, ey = b.top - f.top + 14, up = n.dataset.route === 'above', gap = i.right - f.left + 12, q = 12;
-      const edge = up ? i.top - f.top - 10 : i.bottom - f.top + 10, s = up ? -1 : 1;
-      d = `M${x} ${y + 9 * s}V${edge - q * s}Q${x} ${edge} ${x + q} ${edge}H${gap - q}Q${gap} ${edge} ${gap} ${edge - q * s}V${ey + q * s}Q${gap} ${ey} ${Math.min(gap + q, ex)} ${ey}H${ex}`;
-    }
-    else { const ex = b.left - f.left - 12, ey = b.top - f.top + 14, m = (x + ex) / 2; d = `M${x + 9} ${y}C${m} ${y} ${m} ${ey} ${ex} ${ey}`; }
+    const pic = $$('img', fig).find(i => i.offsetWidth && !i.closest('.off')); if (!pic) return;
+    const small = n.dataset.mx && matchMedia('(max-width:700px)').matches, mob = $('.flow-mob', fig);
+    const f = fig.getBoundingClientRect(), b = (small && mob ? mob.querySelector('.shots') : pic).getBoundingClientRect(), st = pic.closest('.stage').getBoundingClientRect();
+    const x = b.left - f.left + b.width * (small ? n.dataset.mx : n.dataset.x) / 100, y = b.top - f.top + b.height * (small ? n.dataset.my : n.dataset.y) / 100;
+    const end = n.getBoundingClientRect().top - f.top - 6, q = 12, lane = (b.right + st.right) / 2 - f.left, top = (b.top + st.top) / 2 - f.top;
+    const d = n.dataset.route === 'below' ? `M${x} ${y + 9}V${end}`
+      : n.dataset.route === 'above' ? `M${x} ${y - 9}V${top + q}Q${x} ${top} ${x + q} ${top}H${lane - q}Q${lane} ${top} ${lane} ${top + q}V${end}`
+      : `M${x + 9} ${y}H${lane - q}Q${lane} ${y} ${lane} ${y + q}V${end}`;
     fig.insertAdjacentHTML('beforeend', `<svg class="leader" aria-hidden="true"><circle cx="${x}" cy="${y}" r="9"/><path pathLength="1" d="${d}"/></svg>`);
   });
   const notes = on => { toggles.forEach(b => b.setAttribute('aria-pressed', on)); document.body.classList.toggle('notes-on', on); $$('.note').forEach(n => { n.hidden = !on; }); sketch(); };

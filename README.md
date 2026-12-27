@@ -6,8 +6,15 @@ Web estática, sin instalación ni compilación, compatible con GitHub Pages. Ab
 - **js/site.js**: portada (el carrito que se convierte en carguero), notas de Laura, comparador de tiendas, visor de capturas, aro y copiar email. Sin librerías.
 - **js/travel.js**: la imagen que crece al abrir un caso y vuelve a su sitio al regresar. Los navegadores sin esa transición siguen el enlace normal.
 - **js/theme.js**: modo claro y oscuro.
-- **asset/**: imágenes, vídeo y CV originales. En **asset/crop/** están los encuadres sacados de esas capturas, sin retocar datos. La hoja de monstera es una ilustración propia.
+- **asset/**: imágenes, vídeo y CV originales. En **asset/crop/** están los encuadres sacados de esas capturas, sin retocar datos.
 - **asset/fonts/**: Bricolage Grotesque y DM Sans, con licencia OFL.
+
+## Sistema visual
+
+- Un solo contenedor de 1280 px y la misma separación entre secciones.
+- Cada captura va entera y recta sobre un fondo de color (`.stage`), siempre con el mismo radio, margen y sombra.
+- Un color por proyecto: mango (Kimera), cielo (NextPort), arena (CompressFlow) y coral (No Hay Vida Sin Comida). El naranja es la firma de Laura.
+- Los cuatro casos siguen el mismo orden: pregunta, imagen, resumen en cuatro columnas, decisiones y siguiente caso.
 
 ## Idiomas
 
