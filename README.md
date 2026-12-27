@@ -1,21 +1,22 @@
-# Portfolio de Laura Llavador, edición en color
+# Portfolio de Laura Llavador · Del carrito al carguero
 
-Web estática, sin instalación ni compilación. Abre index.html, o sirve la carpeta con `python -m http.server 8000`.
+Web estática, sin instalación ni compilación, compatible con GitHub Pages. Abre index.html o sirve la carpeta con `python -m http.server 8000`.
 
-- **css/site.css**: todo el diseño. Los colores, radios y tamaños están arriba, en `:root`. El color de cada proyecto es `--field` (busca `.case-nextport`, `.case-compressflow`, `.case-comida`).
-- **js/pit.js**: los personajes que caen en la portada. Usa Matter.js (js/matter.min.js, licencia MIT).
-- **js/site.js**: ojos que siguen el cursor, menú móvil, pestañas de Product preview y visor de capturas.
+- **css/site.css**: todo el diseño. Los colores y tamaños están arriba, en `:root`.
+- **js/site.js**: portada (el carrito que se convierte en carguero), notas de Laura, comparador de tiendas, visor de capturas, aro y copiar email. Sin librerías.
+- **js/travel.js**: la imagen que crece al abrir un caso y vuelve a su sitio al regresar. Los navegadores sin esa transición siguen el enlace normal.
 - **js/theme.js**: modo claro y oscuro.
-- **asset/**: tus imágenes, vídeo y CV originales, más la tipografía Host Grotesk (licencia OFL).
+- **asset/**: imágenes, vídeo y CV originales. En **asset/crop/** están los encuadres sacados de esas capturas, sin retocar datos. La hoja de monstera es una ilustración propia.
+- **asset/fonts/**: Bricolage Grotesque y DM Sans, con licencia OFL.
 
 ## Idiomas
 
-Las páginas en inglés están en la raíz y las de español en la carpeta **es/**, con los mismos nombres. Comparten estilos, scripts e imágenes. Si cambias un texto, cámbialo en las dos. El selector EN / ES es un enlace a la misma página en el otro idioma. Los enlaces `hreflang` del `<head>` usan https://www.laurallavador.com/: cámbialos si publicas en otro dominio.
+El inglés está en la raíz y el castellano en **es/**, con los mismos nombres de archivo. Comparten estilos, scripts e imágenes. Si cambias un texto, cámbialo en las dos. Los enlaces `hreflang` del `<head>` usan https://www.laurallavador.com/.
 
-Con la preferencia de reducir movimiento activada en el sistema, no hay animaciones y los personajes aparecen ya colocados.
+## Notas de Laura
 
-## Publicar en tu VPS
+Cada nota es un `<aside class="note">` dentro de su `<figure class="annot">`. `data-x` y `data-y` son el punto de la captura al que apunta la línea, en porcentaje. `data-mx` y `data-my` son el mismo punto en el encuadre móvil.
 
-Actualiza el repositorio en el VPS y sirve como directorio público la carpeta que contiene index.html. No hace falta ejecutar ningún proceso de Node.js. La versión en español queda en /es/. Si quieres rutas sin extensión, como /kimera, configura esa equivalencia en tu servidor web, también para /es/.
+## Movimiento
 
-Esta versión sustituye los CSS, JS y tipografías de la anterior, que siguen en la rama main.
+Con la preferencia de reducir movimiento activada en el sistema, todo aparece directamente en su estado final. Sin JavaScript, la portada, los textos y los enlaces siguen completos.

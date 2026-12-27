@@ -3,382 +3,78 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>NextPort by Moffatt &amp; Nichol | Laura Llavador</title>
-  <meta name="description" content="How Laura Llavador led end-to-end product design for NextPort, an AI-powered maritime operations platform.">
-  <meta name="theme-color" content="#ffffff">
+  <title>NextPort, maritime AI SaaS | Laura Llavador</title>
+  <meta name="description" content="How Laura Llavador, sole product designer at NextPort, made AI predictions easy to tell apart from confirmed berths.">
+  <meta name="theme-color" content="#f8f4ee">
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="alternate" hreflang="en" href="https://www.laurallavador.com/nextport.html">
   <link rel="alternate" hreflang="es" href="https://www.laurallavador.com/es/nextport.html">
   <link rel="alternate" hreflang="x-default" href="https://www.laurallavador.com/nextport.html">
+  <link rel="preload" href="asset/fonts/bricolage-grotesque.woff2" as="font" type="font/woff2" crossorigin>
   <script src="js/theme.js"></script>
+  <script src="js/travel.js"></script>
   <link rel="stylesheet" href="css/site.css">
   <script src="js/site.js" defer></script>
 </head>
 <body class="case case-nextport">
   <a class="skip-link" href="#main">Skip to content</a>
   <header class="site-header">
-    <a class="wordmark" href="index.html" aria-label="Laura Llavador home"><svg class="logo-mark" viewBox="0 0 48 48" aria-hidden="true" focusable="false"><path d="M47.4 24.0L47.1 25.2L46.3 26.3L45.2 27.4L44.1 28.3L43.2 29.1L42.6 30.1L42.5 31.1L42.8 32.4L43.2 33.8L43.4 35.2L43.4 36.6L42.9 37.8L42.0 38.6L40.7 39.0L39.2 39.2L37.8 39.3L36.5 39.4L35.5 39.9L34.8 40.7L34.3 41.8L33.8 43.2L33.1 44.5L32.3 45.6L31.2 46.3L30.0 46.4L28.7 46.0L27.4 45.2L26.1 44.4L25.0 43.8L24.0 43.6L23.0 43.8L21.9 44.4L20.6 45.2L19.3 46.0L18.0 46.4L16.8 46.3L15.7 45.6L14.9 44.5L14.2 43.2L13.7 41.8L13.2 40.7L12.5 39.9L11.5 39.4L10.2 39.3L8.8 39.2L7.3 39.0L6.0 38.6L5.1 37.8L4.6 36.6L4.6 35.2L4.8 33.8L5.2 32.4L5.5 31.1L5.4 30.1L4.8 29.1L3.9 28.3L2.8 27.4L1.7 26.3L0.9 25.2L0.6 24.0L0.9 22.8L1.7 21.7L2.8 20.6L3.9 19.7L4.8 18.9L5.4 17.9L5.5 16.9L5.2 15.6L4.8 14.2L4.6 12.8L4.6 11.4L5.1 10.2L6.0 9.4L7.3 9.0L8.8 8.8L10.2 8.7L11.5 8.6L12.5 8.1L13.2 7.3L13.7 6.2L14.2 4.8L14.9 3.5L15.7 2.4L16.8 1.7L18.0 1.6L19.3 2.0L20.6 2.8L21.9 3.6L23.0 4.2L24.0 4.4L25.0 4.2L26.1 3.6L27.4 2.8L28.7 2.0L30.0 1.6L31.2 1.7L32.3 2.4L33.1 3.5L33.8 4.8L34.3 6.2L34.8 7.3L35.5 8.1L36.5 8.6L37.8 8.7L39.2 8.8L40.7 9.0L42.0 9.4L42.9 10.2L43.4 11.4L43.4 12.8L43.2 14.2L42.8 15.6L42.5 16.9L42.6 17.9L43.2 18.9L44.1 19.7L45.2 20.6L46.3 21.7L47.1 22.8Z" fill="#ff5a36"/><path d="M16 14v15.5a4 4 0 0 0 4 4h5M26.5 14v10a4 4 0 0 0 4 4h3.5" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Laura Llavador</span></a>
-    <nav class="main-nav" aria-label="Main"><a href="index.html#work">Work</a><a href="index.html#about">About</a><a href="index.html#contact">Contact</a><span class="lang" role="group" aria-label="Language"><a aria-current="true" href="nextport.html" lang="en" hreflang="en" aria-label="English">EN</a><a href="es/nextport.html" lang="es" hreflang="es" aria-label="Español">ES</a></span></nav>
-    <div class="header-actions">
-      <button type="button" class="theme-toggle" role="switch" aria-checked="false" aria-label="Dark mode" hidden><span class="knob"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="5"/><path d="M12 2.5v1m0 17v1M2.5 12h1m17 0h1M5.3 5.3l.7.7m12 12 .7.7M5.3 18.7l.7-.7m12-12 .7-.7" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20.9 14.3A9.3 9.3 0 0 1 9.7 3.1a1 1 0 0 0-1.3-1.2 10.5 10.5 0 1 0 13.7 13.7 1 1 0 0 0-1.2-1.3Z"/></svg></span></button>
-      <a class="button header-cta" href="mailto:lauxllavador@gmail.com">Get in touch</a>
-      <button type="button" class="menu-toggle" aria-label="Open navigation menu" aria-controls="mobile-menu" aria-expanded="false" aria-haspopup="dialog"><span></span><span></span></button>
-    </div>
+    <a class="home-link" href="index.html" aria-label="Laura Llavador, home"><svg class="mark " viewBox="0 0 48 48" aria-hidden="true" focusable="false"><path d="M47.4 24.0L47.1 25.2L46.3 26.3L45.2 27.4L44.1 28.3L43.2 29.1L42.6 30.1L42.5 31.1L42.8 32.4L43.2 33.8L43.4 35.2L43.4 36.6L42.9 37.8L42.0 38.6L40.7 39.0L39.2 39.2L37.8 39.3L36.5 39.4L35.5 39.9L34.8 40.7L34.3 41.8L33.8 43.2L33.1 44.5L32.3 45.6L31.2 46.3L30.0 46.4L28.7 46.0L27.4 45.2L26.1 44.4L25.0 43.8L24.0 43.6L23.0 43.8L21.9 44.4L20.6 45.2L19.3 46.0L18.0 46.4L16.8 46.3L15.7 45.6L14.9 44.5L14.2 43.2L13.7 41.8L13.2 40.7L12.5 39.9L11.5 39.4L10.2 39.3L8.8 39.2L7.3 39.0L6.0 38.6L5.1 37.8L4.6 36.6L4.6 35.2L4.8 33.8L5.2 32.4L5.5 31.1L5.4 30.1L4.8 29.1L3.9 28.3L2.8 27.4L1.7 26.3L0.9 25.2L0.6 24.0L0.9 22.8L1.7 21.7L2.8 20.6L3.9 19.7L4.8 18.9L5.4 17.9L5.5 16.9L5.2 15.6L4.8 14.2L4.6 12.8L4.6 11.4L5.1 10.2L6.0 9.4L7.3 9.0L8.8 8.8L10.2 8.7L11.5 8.6L12.5 8.1L13.2 7.3L13.7 6.2L14.2 4.8L14.9 3.5L15.7 2.4L16.8 1.7L18.0 1.6L19.3 2.0L20.6 2.8L21.9 3.6L23.0 4.2L24.0 4.4L25.0 4.2L26.1 3.6L27.4 2.8L28.7 2.0L30.0 1.6L31.2 1.7L32.3 2.4L33.1 3.5L33.8 4.8L34.3 6.2L34.8 7.3L35.5 8.1L36.5 8.6L37.8 8.7L39.2 8.8L40.7 9.0L42.0 9.4L42.9 10.2L43.4 11.4L43.4 12.8L43.2 14.2L42.8 15.6L42.5 16.9L42.6 17.9L43.2 18.9L44.1 19.7L45.2 20.6L46.3 21.7L47.1 22.8Z" fill="#ff572f"/><path d="M16 14v15.500a4 4 0 0 0 4 4h5M26.5 14v10a4 4 0 0 0 4 4h3.5" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Laura Llavador</span></a>
+    <nav aria-label="Main"><a href="index.html#work">Work</a><a href="index.html#about">About</a><a href="#contact">Contact</a></nav>
+    <div class="tools"><span class="lang" role="group" aria-label="Language"><a aria-current="true" href="nextport.html" lang="en" hreflang="en" aria-label="English">EN</a><a href="es/nextport.html" lang="es" hreflang="es" aria-label="Español">ES</a></span>
+    <button type="button" class="theme-toggle" role="switch" aria-checked="false" aria-label="Dark mode" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 3a9 9 0 0 1 0 18Z" fill="currentColor"/></svg></button></div>
   </header>
-  <dialog class="mobile-menu" id="mobile-menu" aria-label="Navigation">
-    <button type="button" class="menu-close" aria-label="Close navigation menu" autofocus><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6 6l12 12M18 6 6 18" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
-    <nav aria-label="Mobile main">
-      <a class="m-work" href="index.html#work">Work<svg class="pal pal-bubble" viewBox="0 0 200 200" aria-hidden="true" focusable="false">
-<path d="M66 26h72a46 46 0 0 1 46 46v22a46 46 0 0 1-46 46H92l-40 31a7 7 0 0 1-11-7l5-29A46 46 0 0 1 20 94V72a46 46 0 0 1 46-46Z" fill="#4763ff"/>
-<path d="M66 26h72a46 46 0 0 1 46 46v5a46 46 0 0 0-46-39H66a46 46 0 0 0-46 39v-5a46 46 0 0 1 46-46Z" fill="#8ea0ff"/>
-<g class="face"><g class="eye"><circle cx="69.0" cy="78" r="15" fill="#fff"/><circle class="pupil" cx="69.0" cy="78" r="8.4" fill="#17130f"/></g><g class="eye"><circle cx="115.0" cy="78" r="15" fill="#fff"/><circle class="pupil" cx="115.0" cy="78" r="8.4" fill="#17130f"/></g><path d="M82.0 99q10.0 10 20 0" fill="none" stroke="#17130f" stroke-width="5" stroke-linecap="round"/><ellipse cx="52" cy="100" rx="8" ry="5" fill="#ff8fb8"/><ellipse cx="132" cy="100" rx="8" ry="5" fill="#ff8fb8"/></g>
-<g class="glass"><path d="m160 158 21 22" stroke="#17130f" stroke-width="15" stroke-linecap="round"/><circle cx="143" cy="139" r="27" fill="#d7f3ff" stroke="#17130f" stroke-width="9"/><path d="M128 134a16 16 0 0 1 12-10" fill="none" stroke="#fff" stroke-width="6" stroke-linecap="round"/></g></svg></a>
-      <a class="m-about" href="index.html#about">About<svg class="pal pal-sun" viewBox="0 0 200 200" aria-hidden="true" focusable="false"><path class="rays" d="M193.0 100.0L191.7 104.0L188.2 107.7L183.3 111.0L178.3 113.8L174.4 116.5L172.4 119.4L172.7 122.9L174.7 127.2L177.6 132.1L180.2 137.4L181.4 142.4L180.5 146.5L177.4 149.3L172.5 150.8L166.6 151.1L160.9 151.1L156.2 151.5L153.0 153.0L151.5 156.2L151.1 160.9L151.1 166.6L150.8 172.5L149.3 177.4L146.5 180.5L142.4 181.4L137.4 180.2L132.1 177.6L127.2 174.7L122.9 172.7L119.4 172.4L116.5 174.4L113.8 178.3L111.0 183.3L107.7 188.2L104.0 191.7L100.0 193.0L96.0 191.7L92.3 188.2L89.0 183.3L86.2 178.3L83.5 174.4L80.6 172.4L77.1 172.7L72.8 174.7L67.9 177.6L62.6 180.2L57.6 181.4L53.5 180.5L50.7 177.4L49.2 172.5L48.9 166.6L48.9 160.9L48.5 156.2L47.0 153.0L43.8 151.5L39.1 151.1L33.4 151.1L27.5 150.8L22.6 149.3L19.5 146.5L18.6 142.4L19.8 137.4L22.4 132.1L25.3 127.2L27.3 122.9L27.6 119.4L25.6 116.5L21.7 113.8L16.7 111.0L11.8 107.7L8.3 104.0L7.0 100.0L8.3 96.0L11.8 92.3L16.7 89.0L21.7 86.2L25.6 83.5L27.6 80.6L27.3 77.1L25.3 72.8L22.4 67.9L19.8 62.6L18.6 57.6L19.5 53.5L22.6 50.7L27.5 49.2L33.4 48.9L39.1 48.9L43.8 48.5L47.0 47.0L48.5 43.8L48.9 39.1L48.9 33.4L49.2 27.5L50.7 22.6L53.5 19.5L57.6 18.6L62.6 19.8L67.9 22.4L72.8 25.3L77.1 27.3L80.6 27.6L83.5 25.6L86.2 21.7L89.0 16.7L92.3 11.8L96.0 8.3L100.0 7.0L104.0 8.3L107.7 11.8L111.0 16.7L113.8 21.7L116.5 25.6L119.4 27.6L122.9 27.3L127.2 25.3L132.1 22.4L137.4 19.8L142.4 18.6L146.5 19.5L149.3 22.6L150.8 27.5L151.1 33.4L151.1 39.1L151.5 43.8L153.0 47.0L156.2 48.5L160.9 48.9L166.6 48.9L172.5 49.2L177.4 50.7L180.5 53.5L181.4 57.6L180.2 62.6L177.6 67.9L174.7 72.8L172.7 77.1L172.4 80.6L174.4 83.5L178.3 86.2L183.3 89.0L188.2 92.3L191.7 96.0Z" fill="#ffc531"/><circle cx="100" cy="100" r="62" fill="#ffdc6b"/><g class="face"><g class="eye"><circle cx="77.0" cy="92" r="15" fill="#fff"/><circle class="pupil" cx="77.0" cy="92" r="8.4" fill="#17130f"/></g><g class="eye"><circle cx="123.0" cy="92" r="15" fill="#fff"/><circle class="pupil" cx="123.0" cy="92" r="8.4" fill="#17130f"/></g><path d="M90.0 113q10.0 10 20 0" fill="none" stroke="#17130f" stroke-width="5" stroke-linecap="round"/><ellipse cx="60" cy="112" rx="8" ry="5" fill="#ff9d5c"/><ellipse cx="140" cy="112" rx="8" ry="5" fill="#ff9d5c"/></g></svg></a>
-      <a class="m-contact" href="index.html#contact">Contact<svg class="pal pal-orange" viewBox="0 0 200 200" aria-hidden="true" focusable="false"><circle cx="100" cy="110" r="78" fill="#ff7a2e"/><path d="M100 32a78 78 0 0 1 78 78q0 5-.6 10A78 78 0 0 0 22.6 120q-.6-5-.6-10a78 78 0 0 1 78-78Z" fill="#ff9c5e"/><path d="M99 38C98 24 104 14 116 8" stroke="#17130f" stroke-width="7" stroke-linecap="round" fill="none"/><path d="M104 34c6-26 32-30 50-24-4 22-26 36-50 24Z" fill="#23b27d"/><g class="face"><g class="eye"><circle cx="76.0" cy="100" r="15" fill="#fff"/><circle class="pupil" cx="76.0" cy="100" r="8.4" fill="#17130f"/></g><g class="eye"><circle cx="124.0" cy="100" r="15" fill="#fff"/><circle class="pupil" cx="124.0" cy="100" r="8.4" fill="#17130f"/></g><path d="M90.0 121q10.0 10 20 0" fill="none" stroke="#17130f" stroke-width="5" stroke-linecap="round"/><ellipse cx="58" cy="122" rx="8" ry="5" fill="#ffc2a0"/><ellipse cx="142" cy="122" rx="8" ry="5" fill="#ffc2a0"/></g></svg></a>
-    </nav>
-    <span class="lang" role="group" aria-label="Language"><a aria-current="true" href="nextport.html" lang="en" hreflang="en" aria-label="English">EN</a><a href="es/nextport.html" lang="es" hreflang="es" aria-label="Español">ES</a></span>
-    <a class="menu-email" href="mailto:lauxllavador@gmail.com">lauxllavador@gmail.com</a>
-  </dialog>
-
   <main id="main">
-    <section class="case-hero" aria-labelledby="case-title">
-      <div class="case-field">
-        <div class="case-hero-copy">
-          <p class="tags"><strong>NextPort by Moffatt &amp; Nichol</strong><span>Design leadership</span><span>Maritime SaaS</span></p>
-          <h1 class="case-title" id="case-title">Building a maritime platform from the ground up.</h1>
-          <p class="case-lede">I led the end-to-end design of NextPort, Moffatt &amp; Nichol’s Technology &amp; Innovation platform for maritime operations. I worked with the team to translate user and market needs into core product workflows and build the design system that ties them together.</p>
-        </div>
-        <div class="case-pal"><svg class="pal pal-ship" viewBox="0 14 200 186" aria-hidden="true" focusable="false">
-<g class="boat"><rect x="134" y="26" width="20" height="34" rx="6" fill="#17130f"/><rect x="134" y="34" width="20" height="8" fill="#ff8fb8"/>
-<rect x="122" y="52" width="46" height="62" rx="10" fill="#fff"/><rect x="130" y="62" width="13" height="13" rx="4" fill="#8fd0ff"/><rect x="148" y="62" width="13" height="13" rx="4" fill="#8fd0ff"/>
-<g class="crates"><rect x="34" y="78" width="40" height="32" rx="6" fill="#ffc531"/><rect x="77" y="78" width="40" height="32" rx="6" fill="#ff8fb8"/><rect x="55" y="43" width="40" height="32" rx="6" fill="#b9a5ff"/><path d="M47 87v14m13-14v14m30-14v14m13-14v14M68 52v14m13-14v14" stroke="#17130f" stroke-opacity=".28" stroke-width="5" stroke-linecap="round"/></g>
-<path d="M18 106h164a9 9 0 0 1 8.5 12l-14 41a22 22 0 0 1-21 15H46a22 22 0 0 1-21-15L9.5 118a9 9 0 0 1 8.5-12Z" fill="#ff5a36"/><path d="M18 106h164a9 9 0 0 1 8.5 12l-1 3H10.5l-1-3a9 9 0 0 1 8.5-12Z" fill="#ff9a7d"/>
-<g class="face"><g class="eye"><circle cx="77.0" cy="136" r="13" fill="#fff"/><circle class="pupil" cx="77.0" cy="136" r="7.3" fill="#17130f"/></g><g class="eye"><circle cx="119.0" cy="136" r="13" fill="#fff"/><circle class="pupil" cx="119.0" cy="136" r="7.3" fill="#17130f"/></g><path d="M88.0 155q10.0 10 20 0" fill="none" stroke="#17130f" stroke-width="5" stroke-linecap="round"/><ellipse cx="60" cy="152" rx="8" ry="5" fill="#ffb29c"/><ellipse cx="136" cy="152" rx="8" ry="5" fill="#ffb29c"/></g></g>
-<path class="wave" d="M-40 172q15-14 30 0t30 0 30 0 30 0 30 0 30 0 30 0 30 0 30 0v22a8 8 0 0 1-8 8H-32a8 8 0 0 1-8-8Z" fill="#1c49e0"/></svg></div>
-      </div>
-      <dl class="case-meta">
-        <div><dt><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M8.5 7V5.5a2 2 0 0 1 2-2h3a2 2 0 0 1 2 2V7" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><rect class="t" x="2" y="6.5" width="20" height="14.5" rx="4.5"/><rect x="9.5" y="10.7" width="5" height="4.6" rx="1.7"/></svg> Role</dt><dd>Senior Product Designer · Product design lead</dd></div>
-        <div><dt><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path class="t" d="M2.5 8h19v8.500a5 5 0 0 1-5 5h-9a5 5 0 0 1-5-5Z"/><path d="M7.500 3h9a5 5 0 0 1 5 5v1.500h-19V8a5 5 0 0 1 5-5Z"/><rect x="12" y="13" width="5.500" height="4.800" rx="1.800"/></svg> Timeline</dt><dd>2022–2026</dd></div>
-        <div><dt><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path class="t" d="M2.9 14.6 12 10l9.1 4.6a1 1 0 0 1 0 1.8l-7.7 3.9a3 3 0 0 1-2.8 0l-7.7-3.9a1 1 0 0 1 0-1.8Z"/><path d="M2.9 7.6l7.7-3.9a3 3 0 0 1 2.8 0l7.7 3.9a1 1 0 0 1 0 1.8l-7.7 3.9a3 3 0 0 1-2.8 0L2.9 9.4a1 1 0 0 1 0-1.8Z"/></svg> Scope</dt><dd>Maritime AI SaaS · Research · Platform UX · Design system · 3D design direction</dd></div>
-      </dl>
-      <nav class="chips" aria-label="Case study sections">
-        <a class="chip" href="#planning"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path class="t" d="M2.5 8h19v8.500a5 5 0 0 1-5 5h-9a5 5 0 0 1-5-5Z"/><path d="M7.500 3h9a5 5 0 0 1 5 5v1.500h-19V8a5 5 0 0 1 5-5Z"/><rect x="12" y="13" width="5.500" height="4.800" rx="1.800"/></svg> Planning with AI</a>
-        <a class="chip" href="#three-d-design"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path class="t" d="M3 8.2 12 13v9a3 3 0 0 1-1.4-.4l-6-3.3A3 3 0 0 1 3 15.7Z"/><path d="M21 8.2 12 13v9a3 3 0 0 0 1.4-.4l6-3.3a3 3 0 0 0 1.6-2.6Z" opacity=".75"/><path d="m4 6.5 6.6-4a3 3 0 0 1 2.9 0l6.5 4L12 11Z"/></svg> 3D design leadership</a>
-      </nav>
+    <section class="cover cover-n" aria-labelledby="case-title">
+      <div class="cover-copy"><p>NextPort by Moffatt &amp; Nichol · Maritime AI SaaS</p><h1 id="case-title">How do you show an <span class="predicted">AI prediction</span> without making it look <span class="confirmed">confirmed?</span></h1></div>
+      <div class="cover-art case-shot"><picture><source media="(max-width:700px)" srcset="asset/crop/n-map-m.webp" width="670" height="562"><img src="asset/crop/n-map-2160.webp" srcset="asset/crop/n-map-1200.webp 1200w, asset/crop/n-map-2160.webp 2160w" sizes="100vw" width="2160" height="1200" alt="NextPort Top View: live map of the bay of Algeciras with one vessel selected and its events panel open" fetchpriority="high"></picture><svg class="trace" viewBox="0 0 2000 1111" aria-hidden="true"><path pathLength="1" d="M1086 514C1110 400 1210 250 1330 262S1430 333 1496 333"/><circle cx="1516" cy="333" r="24"/></svg></div>
+      <figure class="panel-m"><img src="asset/crop/n-panel-m.webp" width="540" height="1044" alt="Events panel of the selected vessel: departure from Tanger Med, arrival in Algeciras 15 minutes late and anchorage" loading="lazy" decoding="async"></figure>
+      <p class="caption">Top View. From where the ship is to what happens to it next.</p>
+    </section>
+    <section class="synopsis" aria-label="Case summary">
+      <dl><div><dt>Who it’s for</dt><dd>Planners, supervisors and dispatchers in ports, who share the same water and the same clock.</dd></div><div><dt>The problem</dt><dd>They work with confirmed events and AI predictions on one screen, and they have to tell them apart at a glance.</dd></div><div><dt>My part</dt><dd>I was the sole product designer, from the platform’s early stages: research, flows, interface and design system. 2022 to 2026.</dd></div><div><dt>Evidence</dt><dd>Interviews, usability tests and analytics. My <a href="asset/LauraLlavadorCV.pdf" target="_blank" rel="noopener">résumé</a> records 25% less interaction friction and 20% less development time.</dd></div></dl>
+      <div class="synopsis-bar"><a class="link" href="#planning">The main decision<svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 4v15m-6-6 6 6 6-6"/></svg></a><a class="link" href="#role">My part and its results<svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 4v15m-6-6 6 6 6-6"/></svg></a><button type="button" class="notes-toggle" aria-pressed="false" hidden><i aria-hidden="true"></i><span>Show Laura’s notes</span></button></div>
     </section>
 
-    <section class="case-showcase case-showcase--maritime" data-case-showcase aria-label="NextPort product preview">
-
-      <div class="showcase-toolbar">
-        <h2 class="showcase-label">Product preview</h2>
-        <div class="showcase-options" data-showcase-options hidden>
-          <button type="button" id="nextport-preview-map-tab" data-showcase-target="nextport-preview-map" aria-controls="nextport-preview-map">Live map</button>
-          <button type="button" id="nextport-preview-planning-tab" data-showcase-target="nextport-preview-planning" aria-controls="nextport-preview-planning">Berth planning</button>
-          <button type="button" id="nextport-preview-alerts-tab" data-showcase-target="nextport-preview-alerts" aria-controls="nextport-preview-alerts">Operational alerts</button>
-        </div>
-      </div>
-      <figure class="showcase-panel" id="nextport-preview-map" data-showcase-panel>
-        <div class="showcase-stage">
-          <a class="case-image-link" href="asset/nextport/topview-vessel-events.png" target="_blank" rel="noopener" aria-label="Enlarge the NextPort live port map">
-            <img src="asset/nextport/topview-vessel-events.webp" width="2160" height="1200" alt="NextPort's live port map with a vessel detail panel showing its event timeline and AI forecasts" fetchpriority="high">
-          </a>
-        </div>
-        <figcaption>Top View brings a live port map and a selected vessel's events and forecasts into the same workspace.</figcaption>
-      </figure>
-      <figure class="showcase-panel" id="nextport-preview-planning" data-showcase-panel>
-        <div class="showcase-stage">
-          <a class="case-image-link" href="asset/nextport/berth-planner-predictions.png" target="_blank" rel="noopener" aria-label="Enlarge the Berth Planner predictions">
-            <img src="asset/nextport/berth-planner-predictions.png" width="2160" height="1200" alt="Berth Planner calendar with AI-predicted vessel slots overlaid on the berth schedule" loading="lazy" decoding="async">
-          </a>
-        </div>
-        <figcaption>Berth Planner shows predicted and confirmed slots on one schedule.</figcaption>
-      </figure>
-      <figure class="showcase-panel" id="nextport-preview-alerts" data-showcase-panel>
-        <div class="showcase-stage">
-          <a class="case-image-link" href="asset/nextport/flowops-alarms.png" target="_blank" rel="noopener" aria-label="Enlarge the FlowOps alarms list">
-            <img src="asset/nextport/flowops-alarms.png" width="2160" height="1200" alt="FlowOps alarms list showing priority, elapsed time and assigned role" loading="lazy" decoding="async">
-          </a>
-        </div>
-        <figcaption><strong>FlowOps.</strong> The alarms list groups the information needed to respond.</figcaption>
-      </figure>
+    <section class="moment" id="planning" aria-labelledby="m1">
+      <div class="moment-copy"><h2 id="m1">Dashed until someone says yes</h2><p>In Berth Planner, the Predictions switch lays the AI’s suggested slots over the schedule. I drew them with a dashed outline and a light tint, and I let the slot underneath show through. A planner sees both versions of the day at once and decides.</p></div>
+      <figure class="annot berth"><a class="zoom " href="asset/nextport/berth-planner-predictions.png"><picture><source media="(max-width:700px)" srcset="asset/crop/n-berth-m.webp" width="567" height="607"><img src="asset/crop/n-berth.webp" width="821" height="516" alt="Close-up of three berths between midnight and 8:00, with dashed AI suggestions over scheduled slots" loading="lazy" decoding="async"></picture><span class="zoom-tag"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M9 4H4v5M15 4h5v5M9 20H4v-5M15 20h5v-5"/></svg><span class="sr">Open full screen</span></span></a><aside class="note" data-x="97.2" data-y="66" data-mx="57.5" data-my="26" hidden><p>A suggestion should never look like a commitment.</p><span>Laura</span></aside>
+      <figcaption class="key"><span><i class="k-dash"></i>Suggested by the AI</span><span><i class="k-solid"></i>On the schedule</span></figcaption></figure>
+      <figure class="full"><a class="zoom " href="asset/nextport/berth-planner-predictions.png"><img src="asset/crop/n-planner-2160.webp" srcset="asset/crop/n-planner-1200.webp 1200w, asset/crop/n-planner-2160.webp 2160w" sizes="100vw" width="2160" height="1200" alt="Berth Planner day view with the Predictions switch on" loading="lazy" decoding="async"><span class="zoom-tag"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M9 4H4v5M15 4h5v5M9 20H4v-5M15 20h5v-5"/></svg><span class="sr">Open full screen</span></span></a><figcaption>The whole day. “Predictions” is on, at the top. This is the only public state of the screen, so the capture is shown as it was published.</figcaption></figure>
     </section>
 
-    <div class="case-body">
-      <section class="case-section" aria-labelledby="direction-title">
-        <div class="case-section-head">
-          <p class="section-tag"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle class="t" cx="12" cy="12" r="10"/><path d="M16.9 7.1a.6.6 0 0 0-.8-.8L10 8.9a2 2 0 0 0-1.1 1.1l-2.6 6.1a.6.6 0 0 0 .8.8l6.1-2.6a2 2 0 0 0 1.1-1.1Z"/></svg>Product direction</p>
-          <h2 id="direction-title">Start with decisions port teams make every day.</h2>
-        </div>
-        <div class="case-copy">
-          <p>Port teams work with live vessel movements, schedules, assets and alerts. They need to know what’s happening, what’s likely to change and where they can act. I used research, interviews and usability testing to shape the product around those decisions.</p>
-        </div>
-        <div class="insight-grid">
-          <article class="insight-card">
-            <span class="icon-badge"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path class="t" d="M6 4.5A1.5 1.5 0 0 1 7.5 3h9A1.5 1.5 0 0 1 18 4.5V10H6Z"/><path d="M2.6 11h18.8a1 1 0 0 1 .95 1.3l-2 5.7a4 4 0 0 1-3.8 2.7H7.4A4 4 0 0 1 3.6 18l-2-5.7A1 1 0 0 1 2.6 11Z"/></svg></span>
-            <h3>Top View</h3>
-            <p>The port’s digital twin brings vessels, resources and services into a live map. Selecting a vessel reveals its speed, route and status, along with a timeline of arrivals, departures and anchorage. I combined confirmed events with predicted ETAs and delays, and designed playback for past and forecast states.</p>
-          </article>
-          <article class="insight-card">
-            <span class="icon-badge"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path class="t" d="M2.9 14.6 12 10l9.1 4.6a1 1 0 0 1 0 1.8l-7.7 3.9a3 3 0 0 1-2.8 0l-7.7-3.9a1 1 0 0 1 0-1.8Z"/><path d="M2.9 7.6l7.7-3.9a3 3 0 0 1 2.8 0l7.7 3.9a1 1 0 0 1 0 1.8l-7.7 3.9a3 3 0 0 1-2.8 0L2.9 9.4a1 1 0 0 1 0-1.8Z"/></svg></span>
-            <h3>Terminal map</h3>
-            <p>Supervisors can zoom in to track quay cranes, yard cranes and trucks. Color-coded equipment states and alarms appear in context, and the shared playback timeline lets teams revisit a moment in the operation.</p>
-          </article>
-          <article class="insight-card">
-            <span class="icon-badge"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path class="t" d="M2.5 8h19v8.500a5 5 0 0 1-5 5h-9a5 5 0 0 1-5-5Z"/><path d="M7.500 3h9a5 5 0 0 1 5 5v1.500h-19V8a5 5 0 0 1 5-5Z"/><rect x="12" y="13" width="5.500" height="4.800" rx="1.800"/></svg></span>
-            <h3>Port Call Schedule</h3>
-            <p>The board separates arrivals, vessels in port and departures so teams can scan the day. I also designed a table view and surfaced weather alerts alongside the schedule so the conditions affecting berthing decisions stay visible.</p>
-          </article>
-        </div>
-        <div class="case-grid">
-          <figure class="case-figure">
-            <a class="case-image-link" href="asset/nextport/terminal-map.png" target="_blank" rel="noopener" aria-label="Enlarge the NextPort terminal map">
-              <img src="asset/nextport/terminal-map.png" width="2160" height="1200" alt="Live terminal map with quay cranes, numbered trucks and orange equipment alarms above a playback timeline" loading="lazy" decoding="async">
-            </a>
-            <figcaption><strong>Terminal map.</strong> Equipment states and alarms appear where the assets are working.</figcaption>
-          </figure>
-          <figure class="case-figure">
-            <a class="case-image-link" href="asset/nextport/port-call-schedule.png" target="_blank" rel="noopener" aria-label="Enlarge the Port Call Schedule board">
-              <img src="asset/nextport/port-call-schedule.png" width="2160" height="1200" alt="Port Call Schedule with columns for arrivals, vessels at port and departures, plus an anchorage weather alert" loading="lazy" decoding="async">
-            </a>
-            <figcaption><strong>Port Call Schedule.</strong> Cards summarize routes, visit status and timing, with local conditions at the top of the board.</figcaption>
-          </figure>
-        </div>
-      </section>
+    <section class="duty" id="role" aria-labelledby="m2">
+      <h2 id="m2">One designer, many ports of call</h2>
+      <ol><li><h3>I listened to port teams</h3><p>Interviews, observed work and usability tests told me which decisions happen every day. The map, the berth plan and the alarms each start from one of them.</p></li>
+      <li><h3>I designed the flows</h3><p>Select a vessel and its timeline opens. Turn on predictions and the plan answers. Prototypes let us test each step before building it.</p></li>
+      <li><h3>I built the shared parts</h3><p>One component library with semantic colors for operational states. My résumé puts the saving in development time at 20%.</p></li></ol>
+      <figure><a class="zoom " href="asset/nextport/design-system-colors.png"><img src="asset/crop/n-design-system-colors-1200.webp" srcset="asset/crop/n-design-system-colors-640.webp 640w, asset/crop/n-design-system-colors-1200.webp 1200w" sizes="(max-width:900px) 100vw, 50vw" width="1200" height="921" alt="Color tokens and semantic palettes of the NextPort design system" loading="lazy" decoding="async"><span class="zoom-tag"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M9 4H4v5M15 4h5v5M9 20H4v-5M15 20h5v-5"/></svg><span class="sr">Open full screen</span></span></a><figcaption>Color tokens from the design system.</figcaption></figure>
+    </section>
 
-      <section class="case-section case-section--band" id="planning" aria-labelledby="planning-title">
-        <div class="case-section-head">
-          <p class="section-tag"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path class="t" d="M2.5 8h19v8.500a5 5 0 0 1-5 5h-9a5 5 0 0 1-5-5Z"/><path d="M7.500 3h9a5 5 0 0 1 5 5v1.500h-19V8a5 5 0 0 1 5-5Z"/><rect x="12" y="13" width="5.500" height="4.800" rx="1.800"/></svg>Planning with AI</p>
-          <h2 id="planning-title">Make predictions easy to compare and question.</h2>
-        </div>
-        <div class="insight-grid insight-grid--two">
-          <article class="insight-card">
-            <span class="icon-badge"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path class="t" d="M2.5 8h19v8.500a5 5 0 0 1-5 5h-9a5 5 0 0 1-5-5Z"/><path d="M7.500 3h9a5 5 0 0 1 5 5v1.500h-19V8a5 5 0 0 1 5-5Z"/><rect x="12" y="13" width="5.500" height="4.800" rx="1.800"/></svg></span>
-            <h3>Berth Planner</h3>
-            <p>Planners can allocate visits across every berth by day, week or month, with a queue that keeps unallocated vessels visible. The Predictions toggle overlays AI-suggested slots on the confirmed schedule. <strong>I used dashed outlines to make the suggestions distinguishable at a glance.</strong></p>
-          </article>
-          <article class="insight-card">
-            <span class="icon-badge"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle class="t" cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="5"/></svg></span>
-            <h3>Trade Off</h3>
-            <p>Vessels often compete for berths, tugboats and anchorage. I laid past and future movements on a shared timeline and added a filter for conflicts that need attention. Planners can inspect the constraints behind an AI recommendation before committing to a change.</p>
-          </article>
-        </div>
-        <div class="case-grid">
-          <figure class="case-figure">
-            <a class="case-image-link" href="asset/nextport/berth-planner-predictions.png" target="_blank" rel="noopener" aria-label="Enlarge the Berth Planner predictions">
-              <img src="asset/nextport/berth-planner-predictions.png" width="2160" height="1200" alt="Berth Planner calendar with AI-predicted vessel slots overlaid on the berth schedule" loading="lazy" decoding="async">
-            </a>
-            <figcaption>Berth Planner shows predicted and confirmed slots on one schedule.</figcaption>
-          </figure>
-          <figure class="case-figure">
-            <a class="case-image-link" href="asset/nextport/trade-off.png" target="_blank" rel="noopener" aria-label="Enlarge the Trade Off timeline">
-              <img src="asset/nextport/trade-off.png" width="2160" height="1200" alt="Trade Off showing vessel movements and berth conflicts on a shared timeline" loading="lazy" decoding="async">
-            </a>
-            <figcaption>Trade Off makes the constraints behind berthing recommendations visible.</figcaption>
-          </figure>
-        </div>
-      </section>
+    <section class="moment" id="flowops" aria-labelledby="m3">
+      <div class="moment-copy"><h2 id="m3">How urgent, for how long, and whose is it?</h2><p>An alarm nobody owns is just noise. In FlowOps I put priority, elapsed time and assigned role on the same row, so the team can decide what to attend to first and who does it.</p></div>
+      <figure class="annot wide flow"><div class="flow-desk"><a class="zoom " href="asset/nextport/flowops-alarms.png"><img src="asset/crop/n-flow-2160.webp" srcset="asset/crop/n-flow-1200.webp 1200w, asset/crop/n-flow-2160.webp 2160w" sizes="(max-width:900px) 100vw, 80vw" width="2160" height="1200" alt="FlowOps alarm list with priority, elapsed time and assigned role. Alarm names are blurred by company policy" loading="lazy" decoding="async"><span class="zoom-tag"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M9 4H4v5M15 4h5v5M9 20H4v-5M15 20h5v-5"/></svg><span class="sr">Open full screen</span></span></a></div><div class="flow-mob"><a class="zoom " href="asset/nextport/flowops-alarms.png"><img src="asset/crop/n-flow-a.webp" width="125" height="826" alt="" loading="lazy" decoding="async"><img src="asset/crop/n-flow-b.webp" width="471" height="826" alt="FlowOps rows with priority, elapsed time and assigned role" loading="lazy" decoding="async"><span class="zoom-tag"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M9 4H4v5M15 4h5v5M9 20H4v-5M15 20h5v-5"/></svg><span class="sr">Open full screen</span></span></a></div><aside class="note" data-x="94" data-y="31" data-mx="96" data-my="4" hidden><p>The row reads left to right as a decision: how serious it is, how long it’s been waiting and who picks it up.</p><span>Laura</span></aside><figcaption>FlowOps. The blurred columns are confidential and stay that way.</figcaption></figure>
+    </section>
 
-      <section class="case-section" aria-labelledby="platform-title">
-        <div class="case-section-head">
-          <p class="section-tag"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path class="t" d="M2.9 14.6 12 10l9.1 4.6a1 1 0 0 1 0 1.8l-7.7 3.9a3 3 0 0 1-2.8 0l-7.7-3.9a1 1 0 0 1 0-1.8Z"/><path d="M2.9 7.6l7.7-3.9a3 3 0 0 1 2.8 0l7.7 3.9a1 1 0 0 1 0 1.8l-7.7 3.9a3 3 0 0 1-2.8 0L2.9 9.4a1 1 0 0 1 0-1.8Z"/></svg>Platform design</p>
-          <h2 id="platform-title">Give every module a shared design language.</h2>
-        </div>
-        <div class="case-copy">
-          <p>I built the design system alongside the product. I streamlined navigation around port tasks and created a reusable component library so the team could build features from shared patterns, including accessible interactions and semantic colors for operational states.</p>
-          <p>Interviews, observed workflows, usability testing and user feedback shaped the experience framework. Across maps, planning tools and dashboards, I used a consistent visual language to keep complex tasks easier to scan and complete.</p>
-        </div>
-        <div class="case-grid">
-          <figure class="case-figure">
-            <a class="case-image-link" href="asset/nextport/design-system-colors.png" target="_blank" rel="noopener" aria-label="Enlarge the design system color tokens">
-              <img src="asset/nextport/design-system-colors.png" width="2521" height="1935" alt="NextPort design system with neutral and semantic color palettes" loading="lazy" decoding="async">
-            </a>
-            <figcaption>Color tokens and semantic palettes from the design system.</figcaption>
-          </figure>
-          <figure class="case-figure">
-            <img src="asset/nextport/np1.webp" width="1479" height="839" alt="Blurred NextPort interface with a notice that access is restricted by company policy" loading="lazy" decoding="async">
-            <figcaption>Original UX framework visual, with the company-policy redaction applied.</figcaption>
-          </figure>
-        </div>
-        <figure class="case-figure">
-          <img src="asset/nextport/npmain.webp" width="5862" height="3942" alt="Blurred collage of NextPort interfaces with a notice that access is restricted by company policy" loading="lazy" decoding="async">
-          <figcaption>Original platform overview, with the company-policy redaction applied.</figcaption>
-        </figure>
-      </section>
+    <section class="three-d" id="three-d-design" aria-labelledby="m4">
+      <figure><video controls preload="none" playsinline width="1052" height="822" poster="asset/nextport/3d-terminal-demo.jpg" aria-label="NextPort’s public demo of the terminal digital twin"><source src="asset/nextport/3d-terminal-demo.mp4" type="video/mp4"></video></figure>
+      <div><h2 id="m4">Directing the 3D terminal</h2><p>I led the design direction of the digital twin’s 3D. The design decisions were mine. The production work was done together with an external company.</p><a class="link" href="https://nextport.ai/" target="_blank" rel="noopener">Public demo at NextPort.ai<svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 17 17 7M8 7h9v9"/></svg></a></div>
+    </section>
 
-      <section class="case-section case-section--band" id="three-d-design" aria-labelledby="three-d-design-title">
-        <div class="case-section-head">
-          <p class="section-tag"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path class="t" d="M3 8.2 12 13v9a3 3 0 0 1-1.4-.4l-6-3.3A3 3 0 0 1 3 15.7Z"/><path d="M21 8.2 12 13v9a3 3 0 0 0 1.4-.4l6-3.3a3 3 0 0 0 1.6-2.6Z" opacity=".75"/><path d="m4 6.5 6.6-4a3 3 0 0 1 2.9 0l6.5 4L12 11Z"/></svg>3D design direction</p>
-          <h2 id="three-d-design-title">Directing the digital twin’s 3D design.</h2>
-        </div>
-        <div class="case-copy">
-          <p>I led the 3D design of NextPort’s digital twin, working in collaboration with an external company.</p>
-        </div>
-        <figure class="case-figure case-video">
-          <video poster="asset/nextport/3d-terminal-demo.jpg" controls muted playsinline loop preload="metadata" width="1052" height="822" aria-label="NextPort 3D terminal digital twin demo">
-            <source src="asset/nextport/3d-terminal-demo.mp4" type="video/mp4">
-            <a href="asset/nextport/3d-terminal-demo.mp4">Watch the NextPort 3D terminal demo.</a>
-          </video>
-          <figcaption>Public NextPort demo of the 3D terminal digital twin. <a href="https://nextport.ai/" target="_blank" rel="noopener">Source · NextPort.ai</a></figcaption>
-        </figure>
-      </section>
-
-      <section class="case-section" aria-labelledby="operations-title">
-        <div class="case-section-head">
-          <p class="section-tag"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path class="t" d="M12 2a6.5 6.5 0 0 1 6.5 6.5c0 4.5 2 6 2.3 7.2a1.5 1.5 0 0 1-1.5 1.8H4.7a1.5 1.5 0 0 1-1.5-1.8c.3-1.2 2.3-2.7 2.3-7.2A6.5 6.5 0 0 1 12 2Z"/><path d="M9.5 20.5h5" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>Performance &amp; alarms</p>
-          <h2 id="operations-title">Help teams see what needs their attention.</h2>
-        </div>
-        <div class="insight-grid insight-grid--two">
-          <article class="insight-card">
-            <span class="icon-badge"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect class="t" x="2.5" y="12" width="5" height="9.5" rx="2.3"/><rect x="9.5" y="2.5" width="5" height="19" rx="2.3"/><rect class="t" x="16.5" y="7.5" width="5" height="14" rx="2.3"/></svg></span>
-            <h3>LeanIQ Analyzer</h3>
-            <p>I designed real-time dashboards around the needs of different roles. Custom layouts and modular widgets let each user prioritize the metrics relevant to their work. The asset performance view breaks down productive and nonproductive time so teams can look for root causes.</p>
-          </article>
-          <article class="insight-card">
-            <span class="icon-badge"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path class="t" d="M12 2a6.5 6.5 0 0 1 6.5 6.5c0 4.5 2 6 2.3 7.2a1.5 1.5 0 0 1-1.5 1.8H4.7a1.5 1.5 0 0 1-1.5-1.8c.3-1.2 2.3-2.7 2.3-7.2A6.5 6.5 0 0 1 12 2Z"/><path d="M9.5 20.5h5" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
-            <h3>FlowOps</h3>
-            <p>I put alarm priority, elapsed time and assigned role together so each alert has an owner and teams can decide what needs attention first. Historical views support review after an event, and configurable rules let teams tune what triggers an alert.</p>
-          </article>
-        </div>
-        <div class="case-grid">
-          <figure class="case-figure">
-            <a class="case-image-link" href="asset/nextport/leaniq-analyzer.png" target="_blank" rel="noopener" aria-label="Enlarge the LeanIQ Analyzer dashboard">
-              <img src="asset/nextport/leaniq-analyzer.png" width="2160" height="1200" alt="LeanIQ Analyzer dashboard with gauges for four time periods and a chart breaking down asset efficiency" loading="lazy" decoding="async">
-            </a>
-            <figcaption><strong>LeanIQ Analyzer.</strong> Asset efficiency gauges and a root-cause breakdown in the same view.</figcaption>
-          </figure>
-          <figure class="case-figure">
-            <a class="case-image-link" href="asset/nextport/flowops-alarms.png" target="_blank" rel="noopener" aria-label="Enlarge the FlowOps alarms list">
-              <img src="asset/nextport/flowops-alarms.png" width="2160" height="1200" alt="FlowOps alarms list showing priority, elapsed time and assigned role" loading="lazy" decoding="async">
-            </a>
-            <figcaption><strong>FlowOps.</strong> The alarms list groups the information needed to respond.</figcaption>
-          </figure>
-        </div>
-      </section>
-
-      <section class="case-section case-section--band" aria-labelledby="process-title">
-        <div class="case-section-head">
-          <p class="section-tag"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20 11a8 8 0 0 0-14.5-3.5L4 9.5M4 4.5v5h5M4 13a8 8 0 0 0 14.5 3.5l1.5-2m0 5v-5h-5" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>Design process</p>
-          <h2 id="process-title">Adapt the process to how ports work.</h2>
-        </div>
-        <div class="case-copy">
-          <p>I took the team from discovery to testing and iteration. Research helped us understand the realities of port operations, and prototypes let us test how people would use the product before committing to a design.</p>
-        </div>
-        <ol class="process-grid">
-          <li>
-            <span class="icon-badge"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle class="t" cx="10.3" cy="10.3" r="8.3"/><circle cx="10.3" cy="10.3" r="4"/><path d="m17 17 4 4" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" style="stroke-width:3.6"/></svg></span>
-            <h3>Research</h3>
-            <p>Discovery, user interviews, surveys, analytics and competitive analysis.</p>
-          </li>
-          <li>
-            <span class="icon-badge"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle class="t" cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="5"/></svg></span>
-            <h3>Definition</h3>
-            <p>Personas, journey maps, problem statements and card sorting.</p>
-          </li>
-          <li>
-            <span class="icon-badge"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M14.2 4.2a3.3 3.3 0 0 1 4.7 0l.9.9a3.3 3.3 0 0 1 0 4.7l-9.6 9.6a3 3 0 0 1-1.500.8l-4.200.9a1 1 0 0 1-1.2-1.2l.9-4.2a3 3 0 0 1 .8-1.5Z"/><circle class="t" cx="16.9" cy="7.1" r="2.3"/><path class="t" d="M14 19.2h6a1.4 1.4 0 0 1 0 2.8h-6a1.4 1.4 0 0 1 0-2.8Z"/></svg></span>
-            <h3>Ideation</h3>
-            <p>Brainstorming, sketching, information architecture and Crazy 8s.</p>
-          </li>
-          <li>
-            <span class="icon-badge"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path class="t" d="M2.9 14.6 12 10l9.1 4.6a1 1 0 0 1 0 1.8l-7.7 3.9a3 3 0 0 1-2.8 0l-7.7-3.9a1 1 0 0 1 0-1.8Z"/><path d="M2.9 7.6l7.7-3.9a3 3 0 0 1 2.8 0l7.7 3.9a1 1 0 0 1 0 1.8l-7.7 3.9a3 3 0 0 1-2.8 0L2.9 9.4a1 1 0 0 1 0-1.8Z"/></svg></span>
-            <h3>Prototyping</h3>
-            <p>Wireframes, high-fidelity prototypes and reusable design system components.</p>
-          </li>
-          <li>
-            <span class="icon-badge"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle class="t" cx="12" cy="12" r="10"/><path d="m7.5 12.3 3 3 6-6.3" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
-            <h3>Testing</h3>
-            <p>Usability testing with users, A/B testing and accessibility checks.</p>
-          </li>
-          <li>
-            <span class="icon-badge"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20 11a8 8 0 0 0-14.5-3.5L4 9.5M4 4.5v5h5M4 13a8 8 0 0 0 14.5 3.5l1.5-2m0 5v-5h-5" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
-            <h3>Iteration</h3>
-            <p>Analytics review, feedback integration and performance metrics.</p>
-          </li>
-        </ol>
-      </section>
-
-      <section class="case-section case-section--band" aria-labelledby="toolkit-title">
-        <div class="case-section-head">
-          <p class="section-tag"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M14.2 4.2a3.3 3.3 0 0 1 4.7 0l.9.9a3.3 3.3 0 0 1 0 4.7l-9.6 9.6a3 3 0 0 1-1.500.8l-4.200.9a1 1 0 0 1-1.2-1.2l.9-4.2a3 3 0 0 1 .8-1.5Z"/><circle class="t" cx="16.9" cy="7.1" r="2.3"/><path class="t" d="M14 19.2h6a1.4 1.4 0 0 1 0 2.8h-6a1.4 1.4 0 0 1 0-2.8Z"/></svg>Skills &amp; tools</p>
-          <h2 id="toolkit-title">UX toolkit.</h2>
-        </div>
-        <div class="case-copy">
-          <p><strong>Tools.</strong> Figma, Adobe XD, Illustrator, Photoshop, Miro, Notion, Hotjar, Google Analytics, Lucky Orange and HTML/CSS.</p>
-          <p><strong>Certification.</strong> Artificial Intelligence Micro-Certification (AIC), 2025.</p>
-          <p>The skills below are self-assessments from my original case study.</p>
-        </div>
-        <div class="toolkit-grid">
-          <div class="insight-card">
-            <span class="icon-badge"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M14.2 4.2a3.3 3.3 0 0 1 4.7 0l.9.9a3.3 3.3 0 0 1 0 4.7l-9.6 9.6a3 3 0 0 1-1.500.8l-4.200.9a1 1 0 0 1-1.2-1.2l.9-4.2a3 3 0 0 1 .8-1.5Z"/><circle class="t" cx="16.9" cy="7.1" r="2.3"/><path class="t" d="M14 19.2h6a1.4 1.4 0 0 1 0 2.8h-6a1.4 1.4 0 0 1 0-2.8Z"/></svg></span>
-            <h3>Design tools</h3>
-            <dl>
-              <dt id="figma-skill">Figma</dt><dd><meter min="0" max="100" value="100" aria-labelledby="figma-skill"></meter> 100%</dd>
-              <dt id="xd-skill">Adobe XD</dt><dd><meter min="0" max="100" value="85" aria-labelledby="xd-skill"></meter> 85%</dd>
-              <dt id="illustrator-skill">Illustrator</dt><dd><meter min="0" max="100" value="100" aria-labelledby="illustrator-skill"></meter> 100%</dd>
-              <dt id="photoshop-skill">Photoshop</dt><dd><meter min="0" max="100" value="75" aria-labelledby="photoshop-skill"></meter> 75%</dd>
-            </dl>
-          </div>
-          <div class="insight-card">
-            <span class="icon-badge"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="8.5" cy="7.5" r="4.5"/><path d="M1.5 19a7 7 0 0 1 14 0 2.5 2.5 0 0 1-2.5 2.5H4A2.5 2.5 0 0 1 1.5 19Z"/><circle class="t" cx="17.5" cy="9.5" r="3.5"/><path class="t" d="M17.5 14.5a5.5 5.5 0 0 1 5.3 5 2 2 0 0 1-2 2h-3.4c.6-2.6 0-5-1.6-6.8a6 6 0 0 1 1.7-.2Z"/></svg></span>
-            <h3>Research &amp; testing</h3>
-            <dl>
-              <dt id="research-skill">Research</dt><dd><meter min="0" max="100" value="90" aria-labelledby="research-skill"></meter> 90%</dd>
-              <dt id="usability-skill">Usability testing</dt><dd><meter min="0" max="100" value="85" aria-labelledby="usability-skill"></meter> 85%</dd>
-              <dt id="analytics-skill">Analytics</dt><dd><meter min="0" max="100" value="80" aria-labelledby="analytics-skill"></meter> 80%</dd>
-              <dt id="ab-skill">A/B testing</dt><dd><meter min="0" max="100" value="75" aria-labelledby="ab-skill"></meter> 75%</dd>
-            </dl>
-          </div>
-          <div class="insight-card">
-            <span class="icon-badge"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect class="t" x="1.5" y="3" width="21" height="18" rx="6"/><path d="m9 8.5-3.5 3.5L9 15.5m6-7 3.5 3.5-3.5 3.5" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
-            <h3>Development &amp; collaboration</h3>
-            <dl>
-              <dt id="html-skill">HTML/CSS</dt><dd><meter min="0" max="100" value="70" aria-labelledby="html-skill"></meter> 70%</dd>
-              <dt id="systems-skill">Design systems</dt><dd><meter min="0" max="100" value="85" aria-labelledby="systems-skill"></meter> 85%</dd>
-              <dt id="responsive-skill">Responsive design</dt><dd><meter min="0" max="100" value="90" aria-labelledby="responsive-skill"></meter> 90%</dd>
-              <dt id="agile-skill">Agile / Scrum</dt><dd><meter min="0" max="100" value="80" aria-labelledby="agile-skill"></meter> 80%</dd>
-            </dl>
-          </div>
-        </div>
-      </section>
-    </div>
-    <a class="next next-compressflow" href="compressflow.html"><span class="next-copy"><span>Next project</span><strong>CompressFlow</strong></span><svg class="pal pal-photo" viewBox="0 10 200 176" aria-hidden="true" focusable="false">
-<g class="squash"><rect x="42" y="26" width="116" height="142" rx="22" fill="#fff"/><rect x="53" y="37" width="94" height="96" rx="13" fill="#8fd0ff"/><circle cx="125" cy="59" r="12" fill="#ffc531"/>
-<path d="M53 112c12-22 25-26 37-14 9-15 27-22 57 6v16a13 13 0 0 1-13 13H66a13 13 0 0 1-13-13Z" fill="#23b27d"/>
-<g class="face"><g class="eye"><circle cx="79.0" cy="104" r="13" fill="#fff"/><circle class="pupil" cx="79.0" cy="104" r="7.3" fill="#17130f"/></g><g class="eye"><circle cx="121.0" cy="104" r="13" fill="#fff"/><circle class="pupil" cx="121.0" cy="104" r="7.3" fill="#17130f"/></g><path d="M90.0 123q10.0 10 20 0" fill="none" stroke="#17130f" stroke-width="5" stroke-linecap="round"/></g><rect x="64" y="145" width="46" height="9" rx="4.5" fill="#dcd6ff"/><rect x="116" y="145" width="20" height="9" rx="4.5" fill="#ff8fb8"/></g>
-<g class="hand hand-l"><path d="M0 98h20" stroke="#17130f" stroke-width="15"/><rect x="14" y="66" width="24" height="64" rx="12" fill="#ff5a36"/></g>
-<g class="hand hand-r"><path d="M200 98h-20" stroke="#17130f" stroke-width="15"/><rect x="162" y="66" width="24" height="64" rx="12" fill="#ff5a36"/></g></svg></a>
+    <section class="moment" aria-labelledby="m5">
+      <div class="moment-copy"><h2 id="m5">The rest of the port</h2></div>
+      <div class="quad"><figure><a class="zoom " href="asset/nextport/port-call-schedule.png"><img src="asset/crop/n-port-call-schedule-1200.webp" srcset="asset/crop/n-port-call-schedule-640.webp 640w, asset/crop/n-port-call-schedule-1200.webp 1200w" sizes="(max-width:900px) 100vw, 45vw" width="1200" height="667" alt="Port Call Schedule. Arrivals, vessels in port and departures, with the weather that affects berthing on top." loading="lazy" decoding="async"><span class="zoom-tag"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M9 4H4v5M15 4h5v5M9 20H4v-5M15 20h5v-5"/></svg><span class="sr">Open full screen</span></span></a><figcaption><b>Port Call Schedule</b> Arrivals, vessels in port and departures, with the weather that affects berthing on top.</figcaption></figure><figure><a class="zoom " href="asset/nextport/trade-off.png"><img src="asset/crop/n-trade-off-1200.webp" srcset="asset/crop/n-trade-off-640.webp 640w, asset/crop/n-trade-off-1200.webp 1200w" sizes="(max-width:900px) 100vw, 45vw" width="1200" height="667" alt="Trade Off. Past and future movements on one timeline, with a filter for conflicts." loading="lazy" decoding="async"><span class="zoom-tag"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M9 4H4v5M15 4h5v5M9 20H4v-5M15 20h5v-5"/></svg><span class="sr">Open full screen</span></span></a><figcaption><b>Trade Off</b> Past and future movements on one timeline, with a filter for conflicts.</figcaption></figure><figure><a class="zoom " href="asset/nextport/terminal-map.png"><img src="asset/crop/n-terminal-map-1200.webp" srcset="asset/crop/n-terminal-map-640.webp 640w, asset/crop/n-terminal-map-1200.webp 1200w" sizes="(max-width:900px) 100vw, 45vw" width="1200" height="667" alt="Terminal map. Cranes and trucks, with alarms where the machine is." loading="lazy" decoding="async"><span class="zoom-tag"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M9 4H4v5M15 4h5v5M9 20H4v-5M15 20h5v-5"/></svg><span class="sr">Open full screen</span></span></a><figcaption><b>Terminal map</b> Cranes and trucks, with alarms where the machine is.</figcaption></figure><figure><a class="zoom " href="asset/nextport/leaniq-analyzer.png"><img src="asset/crop/n-leaniq-analyzer-1200.webp" srcset="asset/crop/n-leaniq-analyzer-640.webp 640w, asset/crop/n-leaniq-analyzer-1200.webp 1200w" sizes="(max-width:900px) 100vw, 45vw" width="1200" height="667" alt="LeanIQ Analyzer. Productive and nonproductive time, down to the root cause." loading="lazy" decoding="async"><span class="zoom-tag"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M9 4H4v5M15 4h5v5M9 20H4v-5M15 20h5v-5"/></svg><span class="sr">Open full screen</span></span></a><figcaption><b>LeanIQ Analyzer</b> Productive and nonproductive time, down to the root cause.</figcaption></figure></div>
+    </section>
+    <nav class="next next-compressflow" aria-label="More cases">
+      <a class="next-main" href="compressflow.html" data-case="compressflow"><span>Next case</span><strong>CompressFlow<svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 12h15m-6-6 6 6-6 6"/></svg></strong><figure data-shot="compressflow"><img src="asset/crop/c-desk-2160.webp" srcset="asset/crop/c-desk-1200.webp 1200w, asset/crop/c-desk-2160.webp 2160w" sizes="(max-width:900px) 100vw, 60vw" width="2160" height="1214" alt="" loading="lazy" decoding="async"></figure></a>
+      <p><a class="link" href="kimera.html">Kimera</a><a class="link" href="comida.html">No Hay Vida Sin Comida</a><a class="link" href="index.html#work">All work</a></p>
+    </nav>
   </main>
-
-  <footer class="contact" id="contact" aria-labelledby="contact-title">
-    <div class="contact-inner">
-      <h2 id="contact-title">Let’s talk!</h2>
-      <div class="contact-actions"><a class="button" href="mailto:lauxllavador@gmail.com"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect class="t" x="2" y="4.5" width="20" height="15.5" rx="5"/><path d="M5.2 8.6 10.6 13a2.3 2.3 0 0 0 2.8 0l5.4-4.4" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>Email me</a><a class="button button-light" href="https://www.linkedin.com/in/laurallavadorgarcia/" target="_blank" rel="noopener">LinkedIn</a></div>
-      <a class="contact-email" href="mailto:lauxllavador@gmail.com">lauxllavador@gmail.com</a>
-    </div>
-    <div class="crowd" aria-hidden="true"><span><svg class="pal pal-orange" viewBox="0 0 200 200" aria-hidden="true" focusable="false"><circle cx="100" cy="110" r="78" fill="#ff7a2e"/><path d="M100 32a78 78 0 0 1 78 78q0 5-.6 10A78 78 0 0 0 22.6 120q-.6-5-.6-10a78 78 0 0 1 78-78Z" fill="#ff9c5e"/><path d="M99 38C98 24 104 14 116 8" stroke="#17130f" stroke-width="7" stroke-linecap="round" fill="none"/><path d="M104 34c6-26 32-30 50-24-4 22-26 36-50 24Z" fill="#23b27d"/><g class="face"><g class="eye"><circle cx="76.0" cy="100" r="15" fill="#fff"/><circle class="pupil" cx="76.0" cy="100" r="8.4" fill="#17130f"/></g><g class="eye"><circle cx="124.0" cy="100" r="15" fill="#fff"/><circle class="pupil" cx="124.0" cy="100" r="8.4" fill="#17130f"/></g><path d="M90.0 121q10.0 10 20 0" fill="none" stroke="#17130f" stroke-width="5" stroke-linecap="round"/><ellipse cx="58" cy="122" rx="8" ry="5" fill="#ffc2a0"/><ellipse cx="142" cy="122" rx="8" ry="5" fill="#ffc2a0"/></g></svg></span><span><svg class="pal pal-bubble" viewBox="0 0 200 200" aria-hidden="true" focusable="false">
-<path d="M66 26h72a46 46 0 0 1 46 46v22a46 46 0 0 1-46 46H92l-40 31a7 7 0 0 1-11-7l5-29A46 46 0 0 1 20 94V72a46 46 0 0 1 46-46Z" fill="#4763ff"/>
-<path d="M66 26h72a46 46 0 0 1 46 46v5a46 46 0 0 0-46-39H66a46 46 0 0 0-46 39v-5a46 46 0 0 1 46-46Z" fill="#8ea0ff"/>
-<g class="face"><g class="eye"><circle cx="69.0" cy="78" r="15" fill="#fff"/><circle class="pupil" cx="69.0" cy="78" r="8.4" fill="#17130f"/></g><g class="eye"><circle cx="115.0" cy="78" r="15" fill="#fff"/><circle class="pupil" cx="115.0" cy="78" r="8.4" fill="#17130f"/></g><path d="M82.0 99q10.0 10 20 0" fill="none" stroke="#17130f" stroke-width="5" stroke-linecap="round"/><ellipse cx="52" cy="100" rx="8" ry="5" fill="#ff8fb8"/><ellipse cx="132" cy="100" rx="8" ry="5" fill="#ff8fb8"/></g>
-<g class="glass"><path d="m160 158 21 22" stroke="#17130f" stroke-width="15" stroke-linecap="round"/><circle cx="143" cy="139" r="27" fill="#d7f3ff" stroke="#17130f" stroke-width="9"/><path d="M128 134a16 16 0 0 1 12-10" fill="none" stroke="#fff" stroke-width="6" stroke-linecap="round"/></g></svg></span><span><svg class="pal pal-ship" viewBox="0 14 200 186" aria-hidden="true" focusable="false">
-<g class="boat"><rect x="134" y="26" width="20" height="34" rx="6" fill="#17130f"/><rect x="134" y="34" width="20" height="8" fill="#ff8fb8"/>
-<rect x="122" y="52" width="46" height="62" rx="10" fill="#fff"/><rect x="130" y="62" width="13" height="13" rx="4" fill="#8fd0ff"/><rect x="148" y="62" width="13" height="13" rx="4" fill="#8fd0ff"/>
-<g class="crates"><rect x="34" y="78" width="40" height="32" rx="6" fill="#ffc531"/><rect x="77" y="78" width="40" height="32" rx="6" fill="#ff8fb8"/><rect x="55" y="43" width="40" height="32" rx="6" fill="#b9a5ff"/><path d="M47 87v14m13-14v14m30-14v14m13-14v14M68 52v14m13-14v14" stroke="#17130f" stroke-opacity=".28" stroke-width="5" stroke-linecap="round"/></g>
-<path d="M18 106h164a9 9 0 0 1 8.5 12l-14 41a22 22 0 0 1-21 15H46a22 22 0 0 1-21-15L9.5 118a9 9 0 0 1 8.5-12Z" fill="#ff5a36"/><path d="M18 106h164a9 9 0 0 1 8.5 12l-1 3H10.5l-1-3a9 9 0 0 1 8.5-12Z" fill="#ff9a7d"/>
-<g class="face"><g class="eye"><circle cx="77.0" cy="136" r="13" fill="#fff"/><circle class="pupil" cx="77.0" cy="136" r="7.3" fill="#17130f"/></g><g class="eye"><circle cx="119.0" cy="136" r="13" fill="#fff"/><circle class="pupil" cx="119.0" cy="136" r="7.3" fill="#17130f"/></g><path d="M88.0 155q10.0 10 20 0" fill="none" stroke="#17130f" stroke-width="5" stroke-linecap="round"/><ellipse cx="60" cy="152" rx="8" ry="5" fill="#ffb29c"/><ellipse cx="136" cy="152" rx="8" ry="5" fill="#ffb29c"/></g></g>
-<path class="wave" d="M-40 172q15-14 30 0t30 0 30 0 30 0 30 0 30 0 30 0 30 0 30 0v22a8 8 0 0 1-8 8H-32a8 8 0 0 1-8-8Z" fill="#1c49e0"/></svg></span><span><svg class="pal pal-sun" viewBox="0 0 200 200" aria-hidden="true" focusable="false"><path class="rays" d="M193.0 100.0L191.7 104.0L188.2 107.7L183.3 111.0L178.3 113.8L174.4 116.5L172.4 119.4L172.7 122.9L174.7 127.2L177.6 132.1L180.2 137.4L181.4 142.4L180.5 146.5L177.4 149.3L172.5 150.8L166.6 151.1L160.9 151.1L156.2 151.5L153.0 153.0L151.5 156.2L151.1 160.9L151.1 166.6L150.8 172.5L149.3 177.4L146.5 180.5L142.4 181.4L137.4 180.2L132.1 177.6L127.2 174.7L122.9 172.7L119.4 172.4L116.5 174.4L113.8 178.3L111.0 183.3L107.7 188.2L104.0 191.7L100.0 193.0L96.0 191.7L92.3 188.2L89.0 183.3L86.2 178.3L83.5 174.4L80.6 172.4L77.1 172.7L72.8 174.7L67.9 177.6L62.6 180.2L57.6 181.4L53.5 180.5L50.7 177.4L49.2 172.5L48.9 166.6L48.9 160.9L48.5 156.2L47.0 153.0L43.8 151.5L39.1 151.1L33.4 151.1L27.5 150.8L22.6 149.3L19.5 146.5L18.6 142.4L19.8 137.4L22.4 132.1L25.3 127.2L27.3 122.9L27.6 119.4L25.6 116.5L21.7 113.8L16.7 111.0L11.8 107.7L8.3 104.0L7.0 100.0L8.3 96.0L11.8 92.3L16.7 89.0L21.7 86.2L25.6 83.5L27.6 80.6L27.3 77.1L25.3 72.8L22.4 67.9L19.8 62.6L18.6 57.6L19.5 53.5L22.6 50.7L27.5 49.2L33.4 48.9L39.1 48.9L43.8 48.5L47.0 47.0L48.5 43.8L48.9 39.1L48.9 33.4L49.2 27.5L50.7 22.6L53.5 19.5L57.6 18.6L62.6 19.8L67.9 22.4L72.8 25.3L77.1 27.3L80.6 27.6L83.5 25.6L86.2 21.7L89.0 16.7L92.3 11.8L96.0 8.3L100.0 7.0L104.0 8.3L107.7 11.8L111.0 16.7L113.8 21.7L116.5 25.6L119.4 27.6L122.9 27.3L127.2 25.3L132.1 22.4L137.4 19.8L142.4 18.6L146.5 19.5L149.3 22.6L150.8 27.5L151.1 33.4L151.1 39.1L151.5 43.8L153.0 47.0L156.2 48.5L160.9 48.9L166.6 48.9L172.5 49.2L177.4 50.7L180.5 53.5L181.4 57.6L180.2 62.6L177.6 67.9L174.7 72.8L172.7 77.1L172.4 80.6L174.4 83.5L178.3 86.2L183.3 89.0L188.2 92.3L191.7 96.0Z" fill="#ffc531"/><circle cx="100" cy="100" r="62" fill="#ffdc6b"/><g class="face"><g class="eye"><circle cx="77.0" cy="92" r="15" fill="#fff"/><circle class="pupil" cx="77.0" cy="92" r="8.4" fill="#17130f"/></g><g class="eye"><circle cx="123.0" cy="92" r="15" fill="#fff"/><circle class="pupil" cx="123.0" cy="92" r="8.4" fill="#17130f"/></g><path d="M90.0 113q10.0 10 20 0" fill="none" stroke="#17130f" stroke-width="5" stroke-linecap="round"/><ellipse cx="60" cy="112" rx="8" ry="5" fill="#ff9d5c"/><ellipse cx="140" cy="112" rx="8" ry="5" fill="#ff9d5c"/></g></svg></span><span><svg class="pal pal-burger" viewBox="0 4 200 190" aria-hidden="true" focusable="false">
-<path d="M28 150h144a7 7 0 0 1 7 7c0 15-14 25-30 25H51c-16 0-30-10-30-25a7 7 0 0 1 7-7Z" fill="#f59a23"/>
-<g class="l1"><rect x="22" y="128" width="156" height="25" rx="12.5" fill="#7a3420"/></g>
-<g class="l2"><path d="M26 114h148l-32 21a9 9 0 0 1-10 0l-14-9H26Z" fill="#ffd84a"/></g>
-<g class="l3"><path d="M20 104h160a9 9 0 0 1 4 17c-10 5-15-3-23-3s-13 9-22 9-13-9-22-9-13 9-22 9-13-9-22-9-13 9-22 9-13-9-20-9-10 4-15 2a8.5 8.5 0 0 1 4-16Z" fill="#2fc48d"/></g>
-<g class="l4"><path d="M100 18c48 0 80 31 80 74a14 14 0 0 1-14 14H34a14 14 0 0 1-14-14c0-43 32-74 80-74Z" fill="#ffb23e"/><path d="M100 18c48 0 80 31 80 74v3c-5-39-36-65-80-65S25 56 20 95v-3c0-43 32-74 80-74Z" fill="#ffd38a"/>
-<g fill="#fff4d6"><ellipse cx="66" cy="46" rx="6" ry="4" transform="rotate(-28 66 46)"/><ellipse cx="98" cy="38" rx="6" ry="4"/><ellipse cx="132" cy="47" rx="6" ry="4" transform="rotate(28 132 47)"/></g>
-<g class="face"><g class="eye"><circle cx="77.0" cy="72" r="14" fill="#fff"/><circle class="pupil" cx="77.0" cy="72" r="7.8" fill="#17130f"/></g><g class="eye"><circle cx="123.0" cy="72" r="14" fill="#fff"/><circle class="pupil" cx="123.0" cy="72" r="7.8" fill="#17130f"/></g><path d="M90.0 92q10.0 10 20 0" fill="none" stroke="#17130f" stroke-width="5" stroke-linecap="round"/><ellipse cx="58" cy="88" rx="8" ry="5" fill="#ff8b5c"/><ellipse cx="142" cy="88" rx="8" ry="5" fill="#ff8b5c"/></g></g></svg></span><span><svg class="pal pal-photo" viewBox="0 10 200 176" aria-hidden="true" focusable="false">
-<g class="squash"><rect x="42" y="26" width="116" height="142" rx="22" fill="#fff"/><rect x="53" y="37" width="94" height="96" rx="13" fill="#8fd0ff"/><circle cx="125" cy="59" r="12" fill="#ffc531"/>
-<path d="M53 112c12-22 25-26 37-14 9-15 27-22 57 6v16a13 13 0 0 1-13 13H66a13 13 0 0 1-13-13Z" fill="#23b27d"/>
-<g class="face"><g class="eye"><circle cx="79.0" cy="104" r="13" fill="#fff"/><circle class="pupil" cx="79.0" cy="104" r="7.3" fill="#17130f"/></g><g class="eye"><circle cx="121.0" cy="104" r="13" fill="#fff"/><circle class="pupil" cx="121.0" cy="104" r="7.3" fill="#17130f"/></g><path d="M90.0 123q10.0 10 20 0" fill="none" stroke="#17130f" stroke-width="5" stroke-linecap="round"/></g><rect x="64" y="145" width="46" height="9" rx="4.5" fill="#dcd6ff"/><rect x="116" y="145" width="20" height="9" rx="4.5" fill="#ff8fb8"/></g>
-<g class="hand hand-l"><path d="M0 98h20" stroke="#17130f" stroke-width="15"/><rect x="14" y="66" width="24" height="64" rx="12" fill="#ff5a36"/></g>
-<g class="hand hand-r"><path d="M200 98h-20" stroke="#17130f" stroke-width="15"/><rect x="162" y="66" width="24" height="64" rx="12" fill="#ff5a36"/></g></svg></span></div>
-    <div class="footer-bar"><span>© 2026 Laura Llavador, Senior Product Designer in Valencia, Spain</span><nav aria-label="Footer"><a href="https://www.behance.net/laurallavador" target="_blank" rel="noopener">Behance</a><a href="https://www.linkedin.com/in/laurallavadorgarcia/" target="_blank" rel="noopener">LinkedIn</a><a href="asset/LauraLlavadorCV.pdf" target="_blank" rel="noopener">CV</a><a href="#main">Back to top</a></nav></div>
+  <footer class="contact" id="contact">
+    <h2>Let’s talk</h2>
+    <div class="contact-mail"><a href="mailto:lauxllavador@gmail.com">lauxllavador@gmail.com</a><button type="button" class="copy" data-copy="lauxllavador@gmail.com" data-done="Copied" hidden><span aria-live="polite">Copy email</span></button></div>
+    <nav aria-label="Contact links"><a href="https://www.linkedin.com/in/laurallavadorgarcia/" target="_blank" rel="noopener">LinkedIn<svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 17 17 7M8 7h9v9"/></svg></a><a href="asset/LauraLlavadorCV.pdf" target="_blank" rel="noopener">Résumé (PDF)<svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 17 17 7M8 7h9v9"/></svg></a><a href="https://www.behance.net/laurallavador" target="_blank" rel="noopener">Behance<svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 17 17 7M8 7h9v9"/></svg></a></nav>
+    <p class="colophon">© 2026 Laura Llavador, Senior Product Designer · Valencia, Spain <a href="#main">Back to top</a></p>
   </footer>
 </body>
 </html>

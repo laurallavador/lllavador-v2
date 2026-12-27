@@ -13,7 +13,7 @@
   let theme = recall() || 'light';
   const paint = () => {
     if (root.dataset.theme !== theme) root.dataset.theme = theme;
-    document.querySelector('meta[name="theme-color"]')?.setAttribute('content', theme === 'dark' ? '#17130f' : '#ffffff');
+    document.querySelector('meta[name="theme-color"]')?.setAttribute('content', theme === 'dark' ? '#191713' : '#f8f4ee');
     document.querySelectorAll('.theme-toggle').forEach(b => { b.hidden = false; b.setAttribute('aria-checked', theme === 'dark'); });
   };
   const choose = next => {
