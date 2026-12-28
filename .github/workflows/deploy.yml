@@ -1,0 +1,30 @@
+name: Deploy
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions: {}
+
+concurrency:
+  group: deploy
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Actualizar el VPS
+        env:
+          SSH_KEY: ${{ secrets.VPS_SSH_KEY }}  # clave privada en base64
+        run: |
+          install -m 700 -d ~/.ssh
+          (umask 077; printf '%s' "$SSH_KEY" | base64 -d > ~/.ssh/deploy)
+          # Clave pública del servidor, fijada para no conectar a un impostor
+          echo '91.98.131.168 ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIGDpIjXhq4ks3kqgHBqUcFxanpdrvlj9TpkZ2cQX9jaW' > ~/.ssh/known_hosts
+          # La clave solo puede ejecutar ~/deploy/laurallavador.sh en el VPS
+          ssh -i ~/.ssh/deploy -o IdentitiesOnly=yes -o BatchMode=yes \
+            -o StrictHostKeyChecking=yes -o ConnectTimeout=20 \
+            webdev@91.98.131.168
