@@ -32,8 +32,27 @@
   const menu = $('.mobile-menu'), toggle = $('.menu-toggle');
   toggle.addEventListener('click', () => { menu.showModal(); toggle.setAttribute('aria-expanded', 'true'); });
   menu.addEventListener('close', () => toggle.setAttribute('aria-expanded', 'false'));
-  menu.addEventListener('click', e => { if (e.target.closest('a,.menu-close')) menu.close(); });
+  menu.addEventListener('click', e => { if (e.target.closest('a:not(.m-work),.menu-close')) menu.close(); });
   matchMedia('(min-width: 821px)').addEventListener('change', e => { if (e.matches && menu.open) menu.close(); });
+
+  /* ---- "Work" opens the list of projects, in the header and in the phone menu ---- */
+  const list = $('#work-menu'), opener = $('.main-nav a[href$="#work"]'), phone = $('.m-work');
+  if (list && opener) {
+    const wire = (link, panel, flip) => { link.setAttribute('role', 'button'); link.setAttribute('aria-controls', panel.id); link.setAttribute('aria-expanded', 'false'); link.addEventListener('click', e => { e.preventDefault(); flip(); }); link.addEventListener('keydown', e => { if (e.key === ' ') { e.preventDefault(); flip(); } }); };
+    const show = on => { list.hidden = !on; opener.setAttribute('aria-expanded', on); };
+    wire(opener, list, () => show(list.hidden));
+    addEventListener('pointerdown', e => { if (!list.hidden && !list.contains(e.target) && !opener.contains(e.target)) show(false); });
+    addEventListener('keydown', e => { if (e.key === 'Escape' && !list.hidden) { show(false); opener.focus(); } });
+    list.addEventListener('click', e => { if (e.target.closest('a')) show(false); });
+    list.addEventListener('focusout', e => { if (e.relatedTarget && !list.contains(e.relatedTarget) && e.relatedTarget !== opener) show(false); });
+    matchMedia('(max-width: 820px)').addEventListener('change', () => show(false));
+
+    const nav = phone.parentElement, copy = document.createElement('div');
+    copy.className = 'm-list'; copy.id = 'm-list'; copy.hidden = true; copy.append($('ul', list).cloneNode(true)); phone.after(copy);
+    const unfold = on => { copy.hidden = !on; nav.classList.toggle('is-open', on); phone.setAttribute('aria-expanded', on); if (on) requestAnimationFrame(() => { nav.scrollTop = 0; }); };
+    wire(phone, copy, () => unfold(copy.hidden));
+    menu.addEventListener('close', () => unfold(false));
+  }
 
   /* ---- Changing language keeps your place on the page ---- */
   const PLACE = 'laurallavador-place', page = document.documentElement;

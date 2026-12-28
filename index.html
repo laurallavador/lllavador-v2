@@ -14,6 +14,7 @@
   <link rel="stylesheet" href="css/site.css">
   <script src="js/matter.min.js" defer></script>
   <script src="js/pit.js" defer></script>
+  <script src="js/motion.js" defer></script>
   <script src="js/site.js" defer></script>
 </head>
 <body class="home">
@@ -21,6 +22,18 @@
   <header class="site-header">
     <a class="wordmark" href="index.html" aria-label="Laura Llavador home"><svg class="logo-mark" viewBox="0 0 48 48" aria-hidden="true" focusable="false"><path d="M47.4 24.0L47.1 25.2L46.3 26.3L45.2 27.4L44.1 28.3L43.2 29.1L42.6 30.1L42.5 31.1L42.8 32.4L43.2 33.8L43.4 35.2L43.4 36.6L42.9 37.8L42.0 38.6L40.7 39.0L39.2 39.2L37.8 39.3L36.5 39.4L35.5 39.9L34.8 40.7L34.3 41.8L33.8 43.2L33.1 44.5L32.3 45.6L31.2 46.3L30.0 46.4L28.7 46.0L27.4 45.2L26.1 44.4L25.0 43.8L24.0 43.6L23.0 43.8L21.9 44.4L20.6 45.2L19.3 46.0L18.0 46.4L16.8 46.3L15.7 45.6L14.9 44.5L14.2 43.2L13.7 41.8L13.2 40.7L12.5 39.9L11.5 39.4L10.2 39.3L8.8 39.2L7.3 39.0L6.0 38.6L5.1 37.8L4.6 36.6L4.6 35.2L4.8 33.8L5.2 32.4L5.5 31.1L5.4 30.1L4.8 29.1L3.9 28.3L2.8 27.4L1.7 26.3L0.9 25.2L0.6 24.0L0.9 22.8L1.7 21.7L2.8 20.6L3.9 19.7L4.8 18.9L5.4 17.9L5.5 16.9L5.2 15.6L4.8 14.2L4.6 12.8L4.6 11.4L5.1 10.2L6.0 9.4L7.3 9.0L8.8 8.8L10.2 8.7L11.5 8.6L12.5 8.1L13.2 7.3L13.7 6.2L14.2 4.8L14.9 3.5L15.7 2.4L16.8 1.7L18.0 1.6L19.3 2.0L20.6 2.8L21.9 3.6L23.0 4.2L24.0 4.4L25.0 4.2L26.1 3.6L27.4 2.8L28.7 2.0L30.0 1.6L31.2 1.7L32.3 2.4L33.1 3.5L33.8 4.8L34.3 6.2L34.8 7.3L35.5 8.1L36.5 8.6L37.8 8.7L39.2 8.8L40.7 9.0L42.0 9.4L42.9 10.2L43.4 11.4L43.4 12.8L43.2 14.2L42.8 15.6L42.5 16.9L42.6 17.9L43.2 18.9L44.1 19.7L45.2 20.6L46.3 21.7L47.1 22.8Z" fill="#ff5a36"/><path d="M16 14v15.5a4 4 0 0 0 4 4h5M26.5 14v10a4 4 0 0 0 4 4h3.5" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Laura Llavador</span></a>
     <nav class="main-nav" aria-label="Main"><a href="#work">Work</a><a href="#about">About</a><a href="#contact">Contact</a><span class="lang" role="group" aria-label="Language"><a aria-current="true" href="index.html" lang="en" hreflang="en" aria-label="English">EN</a><a href="es/index.html" lang="es" hreflang="es" aria-label="Español">ES</a></span></nav>
+    <div class="work-menu" id="work-menu" hidden>
+      <ul>
+        <li><a class="wm-kimera" href="kimera.html"><img src="asset/menu/kimera.webp" width="520" height="390" alt="" loading="lazy" decoding="async"><span>Kimera</span></a></li>
+        <li><a class="wm-nextport" href="nextport.html"><img src="asset/menu/nextport.webp" width="520" height="390" alt="" loading="lazy" decoding="async"><span>NextPort</span></a></li>
+        <li><a class="wm-damel" href="damel.html"><img src="asset/menu/damel.webp" width="520" height="390" alt="" loading="lazy" decoding="async"><span>Damel Group</span></a></li>
+        <li><a class="wm-comida" href="comida.html"><img src="asset/menu/comida.webp" width="520" height="390" alt="" loading="lazy" decoding="async"><span>No Hay Vida Sin Comida</span></a></li>
+        <li><a class="wm-honeymayem" href="honeymayem.html"><img src="asset/menu/honeymayem.webp" width="520" height="390" alt="" loading="lazy" decoding="async"><span>Honey Mayem</span></a></li>
+        <li><a class="wm-keyla" href="keyla.html"><img src="asset/menu/keyla.webp" width="520" height="390" alt="" loading="lazy" decoding="async"><span>Keyla</span></a></li>
+        <li><a class="wm-compressflow" href="compressflow.html"><img src="asset/menu/compressflow.webp" width="520" height="390" alt="" loading="lazy" decoding="async"><span>CompressFlow</span></a></li>
+        <li><a class="wm-all" href="#work"><span>See all work</span></a></li>
+      </ul>
+    </div>
     <div class="header-actions">
       <button type="button" class="theme-toggle" role="switch" aria-checked="false" aria-label="Dark mode" hidden><span class="knob"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="5"/><path d="M12 2.5v1m0 17v1M2.5 12h1m17 0h1M5.3 5.3l.7.7m12 12 .7.7M5.3 18.7l.7-.7m12-12 .7-.7" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20.9 14.3A9.3 9.3 0 0 1 9.7 3.1a1 1 0 0 0-1.3-1.2 10.5 10.5 0 1 0 13.7 13.7 1 1 0 0 0-1.2-1.3Z"/></svg></span></button>
       <a class="button header-cta" href="mailto:lauxllavador@gmail.com">Get in touch</a>
@@ -84,7 +97,7 @@
 
     <section class="work" id="work" aria-labelledby="work-title">
       <div class="section-intro"><h2 id="work-title">Selected work</h2><p>From the decisions I owned to the interfaces teams use.</p></div>
-      <div class="cards">
+      <div class="card-stack">
         <article class="card card-kimera">
           <div class="card-copy">
             <p class="tags"><span>Current role</span><span>AI commerce</span></p>
@@ -123,6 +136,63 @@
 <path class="wave" d="M-40 172q15-14 30 0t30 0 30 0 30 0 30 0 30 0 30 0 30 0 30 0v22a8 8 0 0 1-8 8H-32a8 8 0 0 1-8-8Z" fill="#1c49e0"/></svg></div>
           </div>
         </article>
+        <article class="card card-damel">
+          <div class="card-copy">
+            <p class="tags"><span>Multimedia</span><span>360 campaigns</span></p>
+            <h3><a href="damel.html">Damel Group</a></h3>
+            <p>Social media, photography and motion for a sweets brand present in more than 65 countries.</p>
+            <span class="button" aria-hidden="true">Read case study</span>
+          </div>
+          <div class="card-art">
+            <img src="asset/damel/balloons.webp" width="1200" height="1200" alt="" class="sq s1" loading="lazy" decoding="async"><img src="asset/damel/halloween-crew.webp" width="1200" height="1200" alt="" class="sq s2" loading="lazy" decoding="async"><img src="asset/damel/phone.webp" width="1376" height="1500" alt="Damel Group’s Instagram feed on a phone, surrounded by sweets" class="hexa" loading="lazy" decoding="async">
+            <div class="peek"><svg class="pal pal-candy" viewBox="0 0 200 200" aria-hidden="true" focusable="false"><g class="twist l"><path d="M46 100 8 66q-6-6 1-9 9-2 11-11 2-8 9-3Z" fill="#ffc531"/><path d="M46 100 4 126q-7 5 1 10 8 3 9 12 2 8 9 3Z" fill="#ffc531"/><path d="M46 100 12 78M46 100 14 128" stroke="#f59a23" stroke-width="5" stroke-linecap="round"/></g><g class="twist r"><path d="m154 100 38-34q6-6-1-9-9-2-11-11-2-8-9-3Z" fill="#ffc531"/><path d="m154 100 42 26q7 5-1 10-8 3-9 12-2 8-9 3Z" fill="#ffc531"/><path d="m154 100 34-22M154 100l32 28" stroke="#f59a23" stroke-width="5" stroke-linecap="round"/></g><g class="tilt"><circle cx="100" cy="100" r="62" fill="#fff"/><path d="M100 38a62 62 0 0 1 44 18l-30 30a20 20 0 0 0-14-6ZM162 100a62 62 0 0 1-18 44l-30-30a20 20 0 0 0 6-14ZM100 162a62 62 0 0 1-44-18l30-30a20 20 0 0 0 14 6ZM38 100a62 62 0 0 1 18-44l30 30a20 20 0 0 0-6 14Z" fill="#ff5fa2"/><circle cx="100" cy="100" r="43" fill="#fff"/><g class="face"><g class="eye"><circle cx="80.0" cy="94" r="13" fill="#fff"/><circle class="pupil" cx="80.0" cy="94" r="7.3" fill="#17130f"/></g><g class="eye"><circle cx="120.0" cy="94" r="13" fill="#fff"/><circle class="pupil" cx="120.0" cy="94" r="7.3" fill="#17130f"/></g><path d="M90.0 113q10.0 10 20 0" fill="none" stroke="#17130f" stroke-width="5" stroke-linecap="round"/><ellipse cx="66" cy="112" rx="8" ry="5" fill="#ff8fb8"/><ellipse cx="134" cy="112" rx="8" ry="5" fill="#ff8fb8"/></g></g></svg></div>
+          </div>
+        </article>
+        <article class="card card-comida">
+          <div class="card-copy">
+            <p class="tags"><span>Mobile app</span><span>Concept</span></p>
+            <h3><a href="comida.html">No Hay Vida Sin Comida</a></h3>
+            <p>A food delivery app that recommends where to order, or lets people explore for themselves.</p>
+            <span class="button" aria-hidden="true">Read case study</span>
+          </div>
+          <div class="card-art">
+            <img src="asset/comida/screen6.png" width="757" height="1536" alt="" class="bare" loading="lazy" decoding="async"><img src="asset/comida/screen10.webp" width="757" height="1538" alt="" class="bare two" loading="lazy" decoding="async"><div class="peek"><svg class="pal pal-burger" viewBox="0 4 200 190" aria-hidden="true" focusable="false">
+<path d="M28 150h144a7 7 0 0 1 7 7c0 15-14 25-30 25H51c-16 0-30-10-30-25a7 7 0 0 1 7-7Z" fill="#f59a23"/>
+<g class="l1"><rect x="22" y="128" width="156" height="25" rx="12.5" fill="#7a3420"/></g>
+<g class="l2"><path d="M26 114h148l-32 21a9 9 0 0 1-10 0l-14-9H26Z" fill="#ffd84a"/></g>
+<g class="l3"><path d="M20 104h160a9 9 0 0 1 4 17c-10 5-15-3-23-3s-13 9-22 9-13-9-22-9-13 9-22 9-13-9-22-9-13 9-22 9-13-9-20-9-10 4-15 2a8.5 8.5 0 0 1 4-16Z" fill="#2fc48d"/></g>
+<g class="l4"><path d="M100 18c48 0 80 31 80 74a14 14 0 0 1-14 14H34a14 14 0 0 1-14-14c0-43 32-74 80-74Z" fill="#ffb23e"/><path d="M100 18c48 0 80 31 80 74v3c-5-39-36-65-80-65S25 56 20 95v-3c0-43 32-74 80-74Z" fill="#ffd38a"/>
+<g fill="#fff4d6"><ellipse cx="66" cy="46" rx="6" ry="4" transform="rotate(-28 66 46)"/><ellipse cx="98" cy="38" rx="6" ry="4"/><ellipse cx="132" cy="47" rx="6" ry="4" transform="rotate(28 132 47)"/></g>
+<g class="face"><g class="eye"><circle cx="77.0" cy="72" r="14" fill="#fff"/><circle class="pupil" cx="77.0" cy="72" r="7.8" fill="#17130f"/></g><g class="eye"><circle cx="123.0" cy="72" r="14" fill="#fff"/><circle class="pupil" cx="123.0" cy="72" r="7.8" fill="#17130f"/></g><path d="M90.0 92q10.0 10 20 0" fill="none" stroke="#17130f" stroke-width="5" stroke-linecap="round"/><ellipse cx="58" cy="88" rx="8" ry="5" fill="#ff8b5c"/><ellipse cx="142" cy="88" rx="8" ry="5" fill="#ff8b5c"/></g></g></svg></div></div>
+        </article>
+        <article class="card card-mayem">
+          <div class="card-copy">
+            <p class="tags"><span>eCommerce</span><span>Shopify</span></p>
+            <h3><a href="honeymayem.html">Honey Mayem</a></h3>
+            <p>The online store for a Valencian artisan honey company, from the first jar to the checkout.</p>
+            <span class="button" aria-hidden="true">Read case study</span>
+          </div>
+          <div class="card-art">
+            <div class="desk roll"><img src="asset/mayem/home.webp" width="1800" height="3950" alt="Honey Mayem’s online store home page" loading="lazy" decoding="async"></div>
+            <div class="peek"><svg class="pal pal-jar" viewBox="0 0 200 200" aria-hidden="true" focusable="false"><rect x="52" y="18" width="96" height="30" rx="11" fill="#17130f"/><rect x="52" y="27" width="96" height="8" fill="#ffc531"/>
+<path d="M56 48h88c20 10 30 26 30 46v66a30 30 0 0 1-30 30H56a30 30 0 0 1-30-30V94c0-20 10-36 30-46Z" fill="#ffd38a"/>
+<path class="honey" d="M34 88c14-9 28 5 44-2s26-9 42 0 30 2 46-3v76a24 24 0 0 1-24 24H58a24 24 0 0 1-24-24Z" fill="#f59a23"/>
+<path d="M100 78l46 26v44l-46 26-46-26v-44Z" fill="#fff" stroke="#fff" stroke-width="12" stroke-linejoin="round"/>
+<g class="face"><g class="eye"><circle cx="79.0" cy="116" r="14" fill="#fff"/><circle class="pupil" cx="79.0" cy="116" r="7.8" fill="#17130f"/></g><g class="eye"><circle cx="121.0" cy="116" r="14" fill="#fff"/><circle class="pupil" cx="121.0" cy="116" r="7.8" fill="#17130f"/></g><path d="M90.0 136q10.0 10 20 0" fill="none" stroke="#17130f" stroke-width="5" stroke-linecap="round"/><ellipse cx="64" cy="134" rx="8" ry="5" fill="#ff8fb8"/><ellipse cx="136" cy="134" rx="8" ry="5" fill="#ff8fb8"/></g>
+<g class="bee"><ellipse cx="166" cy="24" rx="10" ry="14" fill="#a5dcff" transform="rotate(-24 166 24)"/><ellipse cx="180" cy="25" rx="9" ry="13" fill="#d7f3ff" transform="rotate(20 180 25)"/><rect x="154" y="32" width="38" height="25" rx="12.500" fill="#ffc531"/><path d="M168 32v25M179 32v25" stroke="#17130f" stroke-width="6"/><circle cx="160.500" cy="42" r="2.600" fill="#17130f"/></g></svg></div>
+          </div>
+        </article>
+      </div>
+      <div class="cards">
+        <article class="card card-small card-keyla">
+          <div class="card-art"><img src="asset/keyla/case-scales.webp" width="434" height="854" alt="" class="kc k1" loading="lazy" decoding="async"><img src="asset/keyla/case-daisies.webp" width="434" height="854" alt="" class="kc k2" loading="lazy" decoding="async"><img src="asset/keyla/case-flowers.webp" width="434" height="854" alt="Keyla phone cases with flowers, daisies and fish scales" class="kc k3" loading="lazy" decoding="async">
+            <div class="peek"><svg class="pal pal-case" viewBox="0 0 200 200" aria-hidden="true" focusable="false"><g class="tilt"><rect x="46" y="10" width="108" height="182" rx="26" fill="#fff"/><rect x="53" y="17" width="94" height="168" rx="20" fill="#23b27d"/><path d="M53 120c30-8 62 2 94-14v59a20 20 0 0 1-20 20H73a20 20 0 0 1-20-20Z" fill="#14935f"/>
+<rect x="110" y="25" width="29" height="50" rx="14" fill="#17130f"/><circle cx="124.500" cy="39" r="6" fill="#4763ff"/><circle cx="124.500" cy="60" r="6" fill="#fff"/>
+<g transform="translate(76 44) scale(1)"><g class="spin"><g fill="#fff"><ellipse cx="0" cy="-12" rx="6" ry="11" transform="rotate(0)"/><ellipse cx="0" cy="-12" rx="6" ry="11" transform="rotate(45)"/><ellipse cx="0" cy="-12" rx="6" ry="11" transform="rotate(90)"/><ellipse cx="0" cy="-12" rx="6" ry="11" transform="rotate(135)"/><ellipse cx="0" cy="-12" rx="6" ry="11" transform="rotate(180)"/><ellipse cx="0" cy="-12" rx="6" ry="11" transform="rotate(225)"/><ellipse cx="0" cy="-12" rx="6" ry="11" transform="rotate(270)"/><ellipse cx="0" cy="-12" rx="6" ry="11" transform="rotate(315)"/></g><circle r="7" fill="#ffc531"/></g></g><g transform="translate(70 158) scale(0.8)"><g class="spin"><g fill="#ffabc9"><ellipse cx="0" cy="-12" rx="6" ry="11" transform="rotate(0)"/><ellipse cx="0" cy="-12" rx="6" ry="11" transform="rotate(45)"/><ellipse cx="0" cy="-12" rx="6" ry="11" transform="rotate(90)"/><ellipse cx="0" cy="-12" rx="6" ry="11" transform="rotate(135)"/><ellipse cx="0" cy="-12" rx="6" ry="11" transform="rotate(180)"/><ellipse cx="0" cy="-12" rx="6" ry="11" transform="rotate(225)"/><ellipse cx="0" cy="-12" rx="6" ry="11" transform="rotate(270)"/><ellipse cx="0" cy="-12" rx="6" ry="11" transform="rotate(315)"/></g><circle r="7" fill="#ff5a36"/></g></g><g transform="translate(126 160) scale(1.05)"><g class="spin"><g fill="#fff"><ellipse cx="0" cy="-12" rx="6" ry="11" transform="rotate(0)"/><ellipse cx="0" cy="-12" rx="6" ry="11" transform="rotate(45)"/><ellipse cx="0" cy="-12" rx="6" ry="11" transform="rotate(90)"/><ellipse cx="0" cy="-12" rx="6" ry="11" transform="rotate(135)"/><ellipse cx="0" cy="-12" rx="6" ry="11" transform="rotate(180)"/><ellipse cx="0" cy="-12" rx="6" ry="11" transform="rotate(225)"/><ellipse cx="0" cy="-12" rx="6" ry="11" transform="rotate(270)"/><ellipse cx="0" cy="-12" rx="6" ry="11" transform="rotate(315)"/></g><circle r="7" fill="#ffc531"/></g></g><g transform="translate(98 176) scale(0.55)"><g class="spin"><g fill="#ffc531"><ellipse cx="0" cy="-12" rx="6" ry="11" transform="rotate(0)"/><ellipse cx="0" cy="-12" rx="6" ry="11" transform="rotate(45)"/><ellipse cx="0" cy="-12" rx="6" ry="11" transform="rotate(90)"/><ellipse cx="0" cy="-12" rx="6" ry="11" transform="rotate(135)"/><ellipse cx="0" cy="-12" rx="6" ry="11" transform="rotate(180)"/><ellipse cx="0" cy="-12" rx="6" ry="11" transform="rotate(225)"/><ellipse cx="0" cy="-12" rx="6" ry="11" transform="rotate(270)"/><ellipse cx="0" cy="-12" rx="6" ry="11" transform="rotate(315)"/></g><circle r="7" fill="#ff5a36"/></g></g>
+<g class="face"><g class="eye"><circle cx="78.0" cy="104" r="14" fill="#fff"/><circle class="pupil" cx="78.0" cy="104" r="7.8" fill="#17130f"/></g><g class="eye"><circle cx="120.0" cy="104" r="14" fill="#fff"/><circle class="pupil" cx="120.0" cy="104" r="7.8" fill="#17130f"/></g><path d="M89.0 124q10.0 10 20 0" fill="none" stroke="#17130f" stroke-width="5" stroke-linecap="round"/><ellipse cx="63" cy="122" rx="8" ry="5" fill="#ff8fb8"/><ellipse cx="135" cy="122" rx="8" ry="5" fill="#ff8fb8"/></g></g>
+<g class="leaf"><path d="M150 96c10-26 30-34 46-32 2 20-12 40-42 42Z" fill="#c3d100"/><path d="M155 101q16-20 32-28" fill="none" stroke="#17130f" stroke-width="4" stroke-linecap="round"/></g></svg></div></div>
+          <div class="card-copy"><h3><a href="keyla.html">Keyla</a></h3><p>Eco-friendly phone case brand</p></div>
+        </article>
         <article class="card card-small card-compressflow">
           <div class="card-art"><img src="asset/webflow/compress5.webp" width="1125" height="2436" alt="" class="phone" loading="lazy" decoding="async"><img src="asset/webflow/compress2.webp" width="1125" height="2436" alt="" class="phone two" loading="lazy" decoding="async"><div class="peek"><svg class="pal pal-photo" viewBox="0 10 200 176" aria-hidden="true" focusable="false">
 <g class="squash"><rect x="42" y="26" width="116" height="142" rx="22" fill="#fff"/><rect x="53" y="37" width="94" height="96" rx="13" fill="#8fd0ff"/><circle cx="125" cy="59" r="12" fill="#ffc531"/>
@@ -131,17 +201,6 @@
 <g class="hand hand-l"><path d="M0 98h20" stroke="#17130f" stroke-width="15"/><rect x="14" y="66" width="24" height="64" rx="12" fill="#ff5a36"/></g>
 <g class="hand hand-r"><path d="M200 98h-20" stroke="#17130f" stroke-width="15"/><rect x="162" y="66" width="24" height="64" rx="12" fill="#ff5a36"/></g></svg></div></div>
           <div class="card-copy"><h3><a href="compressflow.html">CompressFlow</a></h3><p>Image optimization for Webflow</p></div>
-        </article>
-        <article class="card card-small card-comida">
-          <div class="card-art"><img src="asset/comida/screen6.png" width="757" height="1536" alt="" class="bare" loading="lazy" decoding="async"><img src="asset/comida/screen10.webp" width="757" height="1538" alt="" class="bare two" loading="lazy" decoding="async"><div class="peek"><svg class="pal pal-burger" viewBox="0 4 200 190" aria-hidden="true" focusable="false">
-<path d="M28 150h144a7 7 0 0 1 7 7c0 15-14 25-30 25H51c-16 0-30-10-30-25a7 7 0 0 1 7-7Z" fill="#f59a23"/>
-<g class="l1"><rect x="22" y="128" width="156" height="25" rx="12.5" fill="#7a3420"/></g>
-<g class="l2"><path d="M26 114h148l-32 21a9 9 0 0 1-10 0l-14-9H26Z" fill="#ffd84a"/></g>
-<g class="l3"><path d="M20 104h160a9 9 0 0 1 4 17c-10 5-15-3-23-3s-13 9-22 9-13-9-22-9-13 9-22 9-13-9-22-9-13 9-22 9-13-9-20-9-10 4-15 2a8.5 8.5 0 0 1 4-16Z" fill="#2fc48d"/></g>
-<g class="l4"><path d="M100 18c48 0 80 31 80 74a14 14 0 0 1-14 14H34a14 14 0 0 1-14-14c0-43 32-74 80-74Z" fill="#ffb23e"/><path d="M100 18c48 0 80 31 80 74v3c-5-39-36-65-80-65S25 56 20 95v-3c0-43 32-74 80-74Z" fill="#ffd38a"/>
-<g fill="#fff4d6"><ellipse cx="66" cy="46" rx="6" ry="4" transform="rotate(-28 66 46)"/><ellipse cx="98" cy="38" rx="6" ry="4"/><ellipse cx="132" cy="47" rx="6" ry="4" transform="rotate(28 132 47)"/></g>
-<g class="face"><g class="eye"><circle cx="77.0" cy="72" r="14" fill="#fff"/><circle class="pupil" cx="77.0" cy="72" r="7.8" fill="#17130f"/></g><g class="eye"><circle cx="123.0" cy="72" r="14" fill="#fff"/><circle class="pupil" cx="123.0" cy="72" r="7.8" fill="#17130f"/></g><path d="M90.0 92q10.0 10 20 0" fill="none" stroke="#17130f" stroke-width="5" stroke-linecap="round"/><ellipse cx="58" cy="88" rx="8" ry="5" fill="#ff8b5c"/><ellipse cx="142" cy="88" rx="8" ry="5" fill="#ff8b5c"/></g></g></svg></div></div>
-          <div class="card-copy"><h3><a href="comida.html">No Hay Vida Sin Comida</a></h3><p>Food delivery app concept</p></div>
         </article>
       </div>
     </section>
