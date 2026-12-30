@@ -20,7 +20,7 @@
       Bodies.rectangle(-60, H / 2 - 1500, 120, H + 3600, wall), Bodies.rectangle(W + 60, H / 2 - 1500, 120, H + 3600, wall)
     ]);
     // The portrait is a round shape resting on the "Currently at" pill.
-    const now = pit.querySelector('.nows');
+    const now = pit.querySelector('.now');
     if (!floats) Composite.add(engine.world, [Bodies.circle(P.x + r, P.y + r, r, wall), Bodies.rectangle(W / 2, (H + now.offsetTop) / 2, now.offsetWidth, H - now.offsetTop, { ...wall, chamfer: { radius: 18 } })]);
     items = els.filter(el => el.offsetParent !== null).map((el, i, all) => {
       const w = el.offsetWidth, h = el.offsetHeight, s = el.dataset.shape;
