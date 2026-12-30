@@ -136,4 +136,13 @@
   /* ---- Things that play once, when they come into view ---- */
   const once = new IntersectionObserver(list => list.forEach(e => { if (e.isIntersecting) { e.target.classList.add('is-in'); once.unobserve(e.target); } }), { threshold: .35 });
   $$('.crowd, .lift, .toolkit-grid').forEach(el => once.observe(el));
+
+  /* ---- Coming soon: a tiny trailer. It plays a few turns while it is on screen. Nothing in it can be pressed ---- */
+  $$('[data-soon]').forEach(card => {
+    const mascot = $('.soon-mascot', card), faces = $$('img', mascot), screens = $$('.s2 img', card), say = $('.soon-say', card), says = say.dataset.says.split('¦');
+    const calm = matchMedia('(prefers-reduced-motion: reduce)').matches, show = (set, n) => set.forEach((e, k) => e.classList.toggle('is-on', k === n % set.length));
+    let n = 0, left = 9, timer;
+    const step = () => { n++; show(faces, n); show(screens, n); say.firstElementChild.textContent = says[n % says.length]; if (!calm) [mascot, say].forEach(e => { e.classList.remove('is-hop'); void e.offsetWidth; e.classList.add('is-hop'); }); };
+    if (!calm) new IntersectionObserver(([e]) => { clearInterval(timer); if (e.isIntersecting) timer = setInterval(() => { if (left-- > 0) { step(); } else clearInterval(timer); }, 2400); }, { threshold: .45 }).observe($('.card-art', card));
+  });
 })();

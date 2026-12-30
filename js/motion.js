@@ -41,7 +41,7 @@
 
   /* ---- Home cards: the screens inside slide into place and sharpen ---- */
   $$('.card').forEach(card => {
-    const art = $('.card-art', card), bits = [...art.children].filter(e => !e.matches('.peek')), roll = $('.roll img', card), s = {};
+    const art = $('.card-art', card), bits = [...art.children].filter(e => !e.matches('.peek,.soon-mascot,.soon-say')), roll = $('.roll img', card), s = {};
     let b, f = 1;
     jobs.push({ read() { b = art.getBoundingClientRect(); }, write() {
       if (b.top > vh * 1.2) return;
